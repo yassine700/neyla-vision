@@ -96,6 +96,7 @@ export const siteData: SiteData = {
   ],
 
   realisations: [
+    { title: "FRIDAY DINNER BESTOF", url: "https://youtu.be/8XjbRPDmM6g", youtubeId: "8XjbRPDmM6g" },
     { title: "DREAMIN AFRICA 2026", url: "https://youtu.be/r_QRniO6vIM", youtubeId: "r_QRniO6vIM" },
     { title: "HTGC", url: "https://youtu.be/gOTkur-rR_w", youtubeId: "gOTkur-rR_w" },
     { title: "white garden", url: "https://youtu.be/WJkb69qLQWc", youtubeId: "WJkb69qLQWc" },
