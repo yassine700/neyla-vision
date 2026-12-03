@@ -103,6 +103,11 @@ export const siteData: SiteData = {
     { title: "DREAMIN AFRICA 2026", url: "https://youtu.be/r_QRniO6vIM", youtubeId: "r_QRniO6vIM" },
     { title: "FINAL ONE LEAGUE", url: "https://youtu.be/JUDtu2fOpTc", youtubeId: "JUDtu2fOpTc" },
     { title: "KARATE ONE LEAGUE", url: "https://youtu.be/z95aeqhrZTA", youtubeId: "z95aeqhrZTA" },
+    {
+      title: "TANGER SALON D'AUTOMOBILE",
+      url: "https://youtu.be/2lkVh-CPmqQ",
+      youtubeId: "2lkVh-CPmqQ",
+    },
     { title: "Neyla Production", url: "https://youtu.be/KEuG2E9hKLc", youtubeId: "KEuG2E9hKLc" },
     { title: "Neyla Production", url: "https://youtu.be/OLXf04fiIKs", youtubeId: "OLXf04fiIKs" },
     { title: "Neyla Production", url: "https://youtu.be/pNXVtk0z9wg", youtubeId: "pNXVtk0z9wg" },
@@ -149,11 +154,6 @@ export const siteData: SiteData = {
     { title: "GITEX", url: "https://youtu.be/0M_1cuI7Ka0", youtubeId: "0M_1cuI7Ka0" },
     { title: "AFRICA DREAMIN", url: "https://youtu.be/6bcMSx1yUKY", youtubeId: "6bcMSx1yUKY" },
     { title: "BEST OF REXA", url: "https://youtu.be/eoXMoNCiicM", youtubeId: "eoXMoNCiicM" },
-    {
-      title: "TANGER SALON D'AUTOMOBILE",
-      url: "https://youtu.be/2lkVh-CPmqQ",
-      youtubeId: "2lkVh-CPmqQ",
-    },
   ],
   portfolio: {
     evenementiel: [
