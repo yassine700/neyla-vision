@@ -1,0 +1,25 @@
+{
+  "name": "neyla-production-mobile",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Application mobile Neyla Production (Capacitor) : enveloppe native du site neylaproduction.ma",
+  "scripts": {
+    "icons": "npx @capacitor/assets generate --iconBackgroundColor '#040406' --splashBackgroundColor '#040406'",
+    "add:ios": "npx cap add ios",
+    "add:android": "npx cap add android",
+    "sync": "npx cap sync",
+    "open:ios": "npx cap open ios",
+    "open:android": "npx cap open android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.0.0",
+    "@capacitor/cli": "^7.0.0",
+    "@capacitor/core": "^7.0.0",
+    "@capacitor/ios": "^7.0.0",
+    "@capacitor/splash-screen": "^7.0.0",
+    "@capacitor/status-bar": "^7.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^3.0.5"
+  }
+}
