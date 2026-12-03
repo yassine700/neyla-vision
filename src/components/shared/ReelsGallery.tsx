@@ -104,8 +104,17 @@ export function ReelsGallery() {
 
   if (isError || !data?.length) return <><InstagramReels /><InstagramLink /></>;
 
+  // Reels Instagram listés dans data/instagramReels.ts mais pas encore importés dans Sanity
+  // (documents « reel-ig-<code> », les « - » du code devenant « _ »).
+  const inSanity = new Set(data.map((reel) => reel.id.replace(/^reel-ig-/, "")));
+  const extraIds = instagramReelIds.filter((id) => !inSanity.has(id.replace(/-/g, "_")));
+
   return <>
     <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4 lg:gap-6">
+      {extraIds.map((id) => <div key={id} className="min-w-0">
+        <InstagramReel id={id} />
+        <h2 className="mt-4 line-clamp-2 font-display text-sm font-semibold uppercase text-foreground">Reel Neyla Production</h2>
+      </div>)}
       {data.map((reel) => <button key={reel.id} type="button" onClick={() => setActive(reel)} aria-label={`Voir ${reel.title}`} className="group min-w-0 text-left">
         <div className="relative aspect-[9/16] overflow-hidden bg-card">
           {reel.cover ? <img src={reel.cover} alt="" loading="lazy" decoding="async" className="size-full object-cover transition-transform duration-500 group-hover:scale-105" /> : reel.youtubeId ? <img src={`https://i.ytimg.com/vi/${reel.youtubeId}/hqdefault.jpg`} alt="" loading="lazy" decoding="async" className="size-full object-cover transition-transform duration-500 group-hover:scale-105" /> : <video src={reel.videoUrl} muted playsInline preload="metadata" className="size-full object-cover" aria-hidden="true" />}
