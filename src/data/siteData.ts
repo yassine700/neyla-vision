@@ -132,11 +132,6 @@ export const siteData: SiteData = {
       url: "https://youtu.be/_Xxc2tr09H0",
       youtubeId: "_Xxc2tr09H0",
     },
-    {
-      title: "06 8eme EDITION DU SALON INTERNATIONAL DU TEXTILE 2",
-      url: "https://youtu.be/qZgEYe42ql8",
-      youtubeId: "qZgEYe42ql8",
-    },
     { title: "LAFARGE", url: "https://youtu.be/M4zdseMhF_o", youtubeId: "M4zdseMhF_o" },
     {
       title: "best of all nad publication",
