@@ -132,6 +132,8 @@ export const siteData: SiteData = {
       url: "https://youtu.be/_Xxc2tr09H0",
       youtubeId: "_Xxc2tr09H0",
     },
+    { title: "MARATHON BOUSKOURA", url: "https://youtu.be/zFOTCZVWsEU", youtubeId: "zFOTCZVWsEU" },
+    { title: "MARATHON CASA", url: "https://youtu.be/dS6se5XrTUg", youtubeId: "dS6se5XrTUg" },
     { title: "LAFARGE", url: "https://youtu.be/M4zdseMhF_o", youtubeId: "M4zdseMhF_o" },
     {
       title: "best of all nad publication",
@@ -141,8 +143,6 @@ export const siteData: SiteData = {
     { title: "FORMATION ESCA", url: "https://youtu.be/-ZpQdqXDii4", youtubeId: "-ZpQdqXDii4" },
     { title: "AIEM", url: "https://youtu.be/fxsMnF0e1Hs", youtubeId: "fxsMnF0e1Hs" },
     { title: "mesidor", url: "https://youtu.be/piwiymbXf6U", youtubeId: "piwiymbXf6U" },
-    { title: "MARATHON BOUSKOURA", url: "https://youtu.be/zFOTCZVWsEU", youtubeId: "zFOTCZVWsEU" },
-    { title: "MARATHON CASA", url: "https://youtu.be/dS6se5XrTUg", youtubeId: "dS6se5XrTUg" },
     { title: "charaka", url: "https://youtu.be/ojVfYnutpwo", youtubeId: "ojVfYnutpwo" },
     { title: "EDS", url: "https://youtu.be/svy2gkeHlaI", youtubeId: "svy2gkeHlaI" },
     { title: "GITEX", url: "https://youtu.be/0M_1cuI7Ka0", youtubeId: "0M_1cuI7Ka0" },
