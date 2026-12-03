@@ -4,7 +4,6 @@ export const INSTAGRAM_ACCOUNT = "neylaproduction";
 // Pour en ajouter un : copier le code entre /reel/ et le / final de son lien Instagram.
 export const instagramReelIds = [
   "DdxCKexsm0T",
-  "Ddv50cWtasP",
   "Ddtgilks8MJ",
   "DdtgcShsPQ6",
   "DdtgLIpstFe",
