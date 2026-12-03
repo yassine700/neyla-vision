@@ -96,6 +96,7 @@ export const siteData: SiteData = {
   ],
 
   realisations: [
+    { title: "FINAL ONE LEAGUE", url: "https://youtu.be/JUDtu2fOpTc", youtubeId: "JUDtu2fOpTc" },
     { title: "KARATE ONE LEAGUE", url: "https://youtu.be/z95aeqhrZTA", youtubeId: "z95aeqhrZTA" },
     { title: "FRIDAY DINNER BESTOF", url: "https://youtu.be/8XjbRPDmM6g", youtubeId: "8XjbRPDmM6g" },
     { title: "DREAMIN AFRICA 2026", url: "https://youtu.be/r_QRniO6vIM", youtubeId: "r_QRniO6vIM" },
