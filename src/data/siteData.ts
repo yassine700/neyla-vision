@@ -98,6 +98,7 @@ export const siteData: SiteData = {
   ],
 
   realisations: [
+    { title: "HTGC", url: "https://youtu.be/gOTkur-rR_w", youtubeId: "gOTkur-rR_w" },
     { title: "Neyla Production", url: "https://youtu.be/fyRIb0gvMcE", youtubeId: "fyRIb0gvMcE" },
     { title: "DREAMIN AFRICA 2026", url: "https://youtu.be/r_QRniO6vIM", youtubeId: "r_QRniO6vIM" },
     { title: "FINAL ONE LEAGUE", url: "https://youtu.be/JUDtu2fOpTc", youtubeId: "JUDtu2fOpTc" },
@@ -115,7 +116,6 @@ export const siteData: SiteData = {
     },
     { title: "dreamin africa 2025", url: "https://youtu.be/TJsticcbRI8", youtubeId: "TJsticcbRI8" },
     { title: "FRIDAY DINNER BESTOF", url: "https://youtu.be/8XjbRPDmM6g", youtubeId: "8XjbRPDmM6g" },
-    { title: "HTGC", url: "https://youtu.be/gOTkur-rR_w", youtubeId: "gOTkur-rR_w" },
     { title: "white garden", url: "https://youtu.be/WJkb69qLQWc", youtubeId: "WJkb69qLQWc" },
     {
       title: "BEST OF AFRICAMED NEYLA",
