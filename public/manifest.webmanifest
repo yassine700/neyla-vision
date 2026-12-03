@@ -1,0 +1,25 @@
+{
+  "name": "Neyla Production",
+  "short_name": "Neyla",
+  "description": "Agence audiovisuelle et digitale à Casablanca : films, réalisations, reels et contact.",
+  "lang": "fr",
+  "dir": "ltr",
+  "id": "/",
+  "start_url": "/?source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#030305",
+  "theme_color": "#030305",
+  "categories": ["business", "entertainment"],
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Nos réalisations", "url": "/nos-realisations", "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Reels", "url": "/reels", "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Contact", "url": "/contact", "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }] }
+  ]
+}

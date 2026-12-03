@@ -90,6 +90,11 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           "Agence de production audiovisuelle à Casablanca : captation vidéo, shooting corporate, marketing digital et motion design.",
       },
       { name: "author", content: "Neyla Production" },
+      { name: "theme-color", content: "#030305" },
+      { name: "mobile-web-app-capable", content: "yes" },
+      { name: "apple-mobile-web-app-capable", content: "yes" },
+      { name: "apple-mobile-web-app-title", content: "Neyla" },
+      { name: "apple-mobile-web-app-status-bar-style", content: "black" },
       { property: "og:type", content: "website" },
       { property: "og:site_name", content: "Neyla Production" },
       { property: "og:locale", content: "fr_MA" },
@@ -99,6 +104,9 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       {
         src: `https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`,
         async: true,
+      },
+      {
+        children: `if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){});});}`,
       },
       {
         children: `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${GA_MEASUREMENT_ID}');`,
@@ -111,6 +119,8 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       },
       { rel: "icon", type: "image/jpeg", href: "/favicon.jpeg" },
       { rel: "shortcut icon", href: "/favicon.jpeg" },
+      { rel: "manifest", href: "/manifest.webmanifest" },
+      { rel: "apple-touch-icon", href: "/apple-touch-icon.png" },
       { rel: "preconnect", href: "https://player.vimeo.com" },
       { rel: "preconnect", href: "https://i.vimeocdn.com" },
       { rel: "preconnect", href: "https://f.vimeocdn.com" },
