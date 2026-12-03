@@ -11,6 +11,28 @@ function prettify(title: string) {
   return title.replace(/^\d+\s+/, "").trim();
 }
 
+// Vidéo Instagram : le lecteur d'Instagram s'affiche dans la carte (en-tête rogné).
+function InstagramVideoCard({ id, title }: { id: string; title: string }) {
+  return (
+    <div className="group overflow-hidden border border-border bg-card text-left transition-colors duration-300 hover:border-primary">
+      <div className="relative aspect-video overflow-hidden bg-black">
+        <iframe
+          title={title}
+          src={`https://www.instagram.com/reel/${id}/embed`}
+          loading="lazy"
+          allow="encrypted-media; picture-in-picture"
+          allowFullScreen
+          scrolling="no"
+          className="absolute top-[-56px] left-0 h-[calc(100%_+_400px)] w-full border-0"
+        />
+      </div>
+      <div className="p-5">
+        <p className="font-display text-sm tracking-[0.12em] uppercase">{title}</p>
+      </div>
+    </div>
+  );
+}
+
 export function VideoGrid({ limit }: { limit?: number }) {
   const [active, setActive] = useState<PortfolioProject | null>(null);
 
@@ -42,7 +64,9 @@ export function VideoGrid({ limit }: { limit?: number }) {
   return (
     <>
       <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-        {videos.map((video, i) => (
+        {videos.map((video, i) => video.instagramId ? (
+          <InstagramVideoCard key={video.instagramId} id={video.instagramId} title={prettify(video.title)} />
+        ) : (
           <motion.button
             key={video.youtubeId ?? video.url ?? video.title}
             type="button"

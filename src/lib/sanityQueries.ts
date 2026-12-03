@@ -6,6 +6,7 @@ export interface PortfolioProject {
   url: string;
   youtubeId?: string | undefined;
   thumbnail?: string | undefined;
+  instagramId?: string | undefined;
 }
 
 const PROJECTS_QUERY = `*[_type == "project"] | order(order asc, _createdAt desc){

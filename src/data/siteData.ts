@@ -13,6 +13,8 @@ export interface VideoRealisation {
   title: string;
   url: string;
   youtubeId?: string;
+  /** Code d'une vidéo Instagram (entre /reel/ et le / final du lien). */
+  instagramId?: string;
 }
 
 export interface PortfolioCategory {
@@ -96,6 +98,7 @@ export const siteData: SiteData = {
   ],
 
   realisations: [
+    { title: "Neyla Production", url: "https://www.instagram.com/reel/DfNbL4FMxS7/", instagramId: "DfNbL4FMxS7" },
     { title: "FINAL ONE LEAGUE", url: "https://youtu.be/JUDtu2fOpTc", youtubeId: "JUDtu2fOpTc" },
     { title: "KARATE ONE LEAGUE", url: "https://youtu.be/z95aeqhrZTA", youtubeId: "z95aeqhrZTA" },
     { title: "FRIDAY DINNER BESTOF", url: "https://youtu.be/8XjbRPDmM6g", youtubeId: "8XjbRPDmM6g" },
