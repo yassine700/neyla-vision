@@ -1,6 +1,6 @@
 import { motion } from "motion/react";
 import { Volume2, VolumeX } from "lucide-react";
-import { useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 
 import { siteData } from "../../data/siteData";
 import { useHeroContent } from "../../lib/sanityContent";
@@ -9,6 +9,27 @@ export function Hero() {
   const [muted, setMuted] = useState(true);
   const playerRef = useRef<HTMLIFrameElement>(null);
   const { data: hero } = useHeroContent();
+  // La vidéo Vimeo (plusieurs Mo) n'est chargée qu'une fois la page affichée, pour ne pas
+  // retarder le premier affichage. L'image d'aperçu s'affiche immédiatement.
+  const [showVideo, setShowVideo] = useState(false);
+  const [videoReady, setVideoReady] = useState(false);
+
+  useEffect(() => {
+    const nav = navigator as Navigator & { connection?: { saveData?: boolean } };
+    if (nav.connection?.saveData) return;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+    let timer: ReturnType<typeof setTimeout> | undefined;
+    const start = () => {
+      timer = setTimeout(() => setShowVideo(true), 1500);
+    };
+    if (document.readyState === "complete") start();
+    else window.addEventListener("load", start, { once: true });
+    return () => {
+      window.removeEventListener("load", start);
+      if (timer) clearTimeout(timer);
+    };
+  }, []);
 
   const src = useMemo(() => {
     const params = new URLSearchParams({
@@ -45,16 +66,33 @@ export function Hero() {
         aria-hidden
         className="pointer-events-none absolute inset-0 overflow-hidden bg-[#0A0A0A]"
       >
+        <img
+          src="/hero-poster.webp"
+          srcSet="/hero-poster-960.webp 960w, /hero-poster.webp 1920w"
+          sizes="100vw"
+          alt=""
+          width={1920}
+          height={1080}
+          fetchPriority="high"
+          decoding="async"
+          className="absolute inset-0 h-full w-full object-cover"
+        />
+        {showVideo && (
         <iframe
           id="neyla-hero-player"
           ref={playerRef}
           src={src}
           title="Showreel Neyla Production"
           allow="autoplay; fullscreen; picture-in-picture"
-          loading="eager"
-          onLoad={() => sendPlayerCommand("play")}
-          className="absolute top-1/2 left-1/2 aspect-video h-[56.25vw] min-h-full w-[177.77vh] min-w-full -translate-x-1/2 -translate-y-1/2 border-0"
+          onLoad={() => {
+            sendPlayerCommand("play");
+            setTimeout(() => setVideoReady(true), 800);
+          }}
+          className={`absolute top-1/2 left-1/2 aspect-video h-[56.25vw] min-h-full w-[177.77vh] min-w-full -translate-x-1/2 -translate-y-1/2 border-0 transition-opacity duration-700 ${
+            videoReady ? "opacity-100" : "opacity-0"
+          }`}
         />
+        )}
       </div>
       <div
         aria-hidden
@@ -63,8 +101,8 @@ export function Hero() {
 
       <div className="relative mx-auto w-full max-w-7xl px-5 pt-32 pb-24">
         <motion.h1
-          initial={{ opacity: 0, y: 24 }}
-          animate={{ opacity: 1, y: 0 }}
+          initial={{ y: 24 }}
+          animate={{ y: 0 }}
           transition={{ duration: 0.7, delay: 0.08 }}
           className="max-w-4xl text-4xl leading-[0.95] font-bold drop-shadow-xl md:text-7xl"
         >

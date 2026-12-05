@@ -3,7 +3,7 @@ import { Menu, X } from "lucide-react";
 import { useEffect, useState } from "react";
 
 import { navLinks } from "../../data/site";
-import logo from "../../assets/neyla-logo.png";
+import logo from "../../assets/neyla-logo.webp";
 
 export function Navbar() {
   const [open, setOpen] = useState(false);
@@ -31,6 +31,8 @@ export function Navbar() {
           <img
             src={logo}
             alt="Neyla Production"
+            width={512}
+            height={512}
             className={`w-auto origin-left transition-all duration-300 ${
               scrolled ? "h-16 md:h-24" : "h-24 md:h-32"
             }`}
