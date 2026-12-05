@@ -7,10 +7,11 @@ import { seo } from "../lib/seo";
 export const Route = createFileRoute("/team")({
   head: () =>
     seo({
-      title: "Team — Neyla Production",
+      title: "Notre Équipe — Vidéastes & Photographes à Casablanca | Neyla Production",
       description:
         "Rencontrez l'équipe Neyla Production : réalisateurs, vidéastes, photographes et chargés de relations presse basés à Casablanca.",
       path: "/team",
+      breadcrumbs: [{ name: "Team", path: "/team" }],
     }),
   component: EquipePage,
 });

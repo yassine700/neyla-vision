@@ -44,8 +44,48 @@ function isH3SwallowedErrorBody(body: string): boolean {
   }
 }
 
+// SEO: a single canonical host. The old Wix site lived on www.neylaproduction.ma and
+// Google still has those URLs indexed, so every www request gets a permanent (301)
+// redirect to the same path on the bare domain.
+const CANONICAL_HOST = "neylaproduction.ma";
+
+// Sitemaps left over from the old Wix site (e.g. /pages-sitemap.xml) point to the new one.
+const LEGACY_SITEMAP = /^\/[a-z0-9-]*-sitemap\.xml$/i;
+
+function seoRedirect(request: Request): Response | null {
+  const url = new URL(request.url);
+  let changed = false;
+
+  if (url.hostname === `www.${CANONICAL_HOST}`) {
+    url.hostname = CANONICAL_HOST;
+    url.protocol = "https:";
+    url.port = "";
+    changed = true;
+  }
+
+  if (LEGACY_SITEMAP.test(url.pathname)) {
+    url.pathname = "/sitemap.xml";
+    changed = true;
+  } else if (
+    url.pathname.length > 1 &&
+    url.pathname.endsWith("/") &&
+    !url.pathname.startsWith("/studio")
+  ) {
+    // /contact/ -> /contact (canonical URLs have no trailing slash)
+    url.pathname = url.pathname.replace(/\/+$/, "");
+    changed = true;
+  }
+
+  if (!changed) return null;
+  if (request.method !== "GET" && request.method !== "HEAD") return null;
+  return new Response(null, { status: 301, headers: { location: url.toString() } });
+}
+
 export default {
   async fetch(request: Request, env: unknown, ctx: unknown) {
+    const redirect = seoRedirect(request);
+    if (redirect) return redirect;
+
     try {
       const handler = await getServerEntry();
       const response = await handler.fetch(request, env, ctx);

@@ -12,6 +12,7 @@ export const Route = createFileRoute("/nos-realisations")({
       description:
         "Découvrez nos réalisations à Casablanca : films institutionnels, aftermovies événementiels, shooting corporate, culinaire et immobilier au Maroc.",
       path: "/nos-realisations",
+      breadcrumbs: [{ name: "Nos Réalisations", path: "/nos-realisations" }],
     }),
   component: PortfolioPage,
 });

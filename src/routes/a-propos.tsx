@@ -13,6 +13,7 @@ export const Route = createFileRoute("/a-propos")({
       description:
         "Neyla Production est une agence de création audiovisuelle et digitale basée à Casablanca. Découvrez notre vision et l'équipe derrière nos productions.",
       path: "/a-propos",
+      breadcrumbs: [{ name: "À Propos", path: "/a-propos" }],
     }),
   component: AboutPage,
 });

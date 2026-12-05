@@ -18,6 +18,7 @@ import { Route as NosServicesRouteImport } from './routes/nos-services'
 import { Route as ReelsRouteImport } from './routes/reels'
 import { Route as TeamRouteImport } from './routes/team'
 import { Route as StudioIndexRouteImport } from './routes/studio.index'
+import { Route as ServicesSlugRouteImport } from './routes/services.$slug'
 import { Route as StudioSplatRouteImport } from './routes/studio.$'
 
 const IndexRoute = IndexRouteImport.update({
@@ -65,6 +66,11 @@ const StudioIndexRoute = StudioIndexRouteImport.update({
   path: '/studio/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ServicesSlugRoute = ServicesSlugRouteImport.update({
+  id: '/services/$slug',
+  path: '/services/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const StudioSplatRoute = StudioSplatRouteImport.update({
   id: '/studio/$',
   path: '/studio/$',
@@ -80,6 +86,7 @@ export interface FileRoutesByFullPath {
   '/nos-services': typeof NosServicesRoute
   '/reels': typeof ReelsRoute
   '/team': typeof TeamRoute
+  '/services/$slug': typeof ServicesSlugRoute
   '/studio/$': typeof StudioSplatRoute
   '/studio/': typeof StudioIndexRoute
 }
@@ -92,6 +99,7 @@ export interface FileRoutesByTo {
   '/nos-services': typeof NosServicesRoute
   '/reels': typeof ReelsRoute
   '/team': typeof TeamRoute
+  '/services/$slug': typeof ServicesSlugRoute
   '/studio/$': typeof StudioSplatRoute
   '/studio': typeof StudioIndexRoute
 }
@@ -105,6 +113,7 @@ export interface FileRoutesById {
   '/nos-services': typeof NosServicesRoute
   '/reels': typeof ReelsRoute
   '/team': typeof TeamRoute
+  '/services/$slug': typeof ServicesSlugRoute
   '/studio/$': typeof StudioSplatRoute
   '/studio/': typeof StudioIndexRoute
 }
@@ -119,6 +128,7 @@ export interface FileRouteTypes {
     | '/nos-services'
     | '/reels'
     | '/team'
+    | '/services/$slug'
     | '/studio/$'
     | '/studio/'
   fileRoutesByTo: FileRoutesByTo
@@ -131,6 +141,7 @@ export interface FileRouteTypes {
     | '/nos-services'
     | '/reels'
     | '/team'
+    | '/services/$slug'
     | '/studio/$'
     | '/studio'
   id:
@@ -143,6 +154,7 @@ export interface FileRouteTypes {
     | '/nos-services'
     | '/reels'
     | '/team'
+    | '/services/$slug'
     | '/studio/$'
     | '/studio/'
   fileRoutesById: FileRoutesById
@@ -156,6 +168,7 @@ export interface RootRouteChildren {
   NosServicesRoute: typeof NosServicesRoute
   ReelsRoute: typeof ReelsRoute
   TeamRoute: typeof TeamRoute
+  ServicesSlugRoute: typeof ServicesSlugRoute
   StudioSplatRoute: typeof StudioSplatRoute
   StudioIndexRoute: typeof StudioIndexRoute
 }
@@ -225,6 +238,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof StudioIndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/services/$slug': {
+      id: '/services/$slug'
+      path: '/services/$slug'
+      fullPath: '/services/$slug'
+      preLoaderRoute: typeof ServicesSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/studio/$': {
       id: '/studio/$'
       path: '/studio/$'
@@ -244,6 +264,7 @@ const rootRouteChildren: RootRouteChildren = {
   NosServicesRoute: NosServicesRoute,
   ReelsRoute: ReelsRoute,
   TeamRoute: TeamRoute,
+  ServicesSlugRoute: ServicesSlugRoute,
   StudioSplatRoute: StudioSplatRoute,
   StudioIndexRoute: StudioIndexRoute,
 }

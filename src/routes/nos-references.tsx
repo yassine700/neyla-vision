@@ -13,6 +13,7 @@ export const Route = createFileRoute("/nos-references")({
       description:
         "Lafarge, Hyundai, Richbond, UM6P, Gitex Africa, FRMK… découvrez les marques et institutions qui font confiance à Neyla Production à Casablanca.",
       path: "/nos-references",
+      breadcrumbs: [{ name: "Nos Références", path: "/nos-references" }],
     }),
   component: ReferencesPage,
 });

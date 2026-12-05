@@ -14,9 +14,21 @@ type SeoInput = {
   path: string;
   image?: string;
   type?: string;
+  /** Breadcrumb trail after "Accueil", e.g. [{ name: "Nos Services", path: "/nos-services" }] */
+  breadcrumbs?: { name: string; path: string }[];
+  /** Extra JSON-LD objects for this page (Service, FAQPage, …) */
+  schemas?: object[];
 };
 
-export function seo({ title, description, path, image, type = "website" }: SeoInput) {
+export function seo({
+  title,
+  description,
+  path,
+  image,
+  type = "website",
+  breadcrumbs,
+  schemas = [],
+}: SeoInput) {
   const url = absoluteUrl(path);
   const ogImage = image ? absoluteUrl(image) : DEFAULT_OG_IMAGE;
   const meta = [
@@ -37,10 +49,64 @@ export function seo({ title, description, path, image, type = "website" }: SeoIn
     meta,
     links: [{ rel: "canonical", href: url }],
     scripts: [
-      {
-        type: "application/ld+json",
-        children: JSON.stringify(localBusinessSchema()),
-      },
+      localBusinessSchema(),
+      ...(breadcrumbs?.length ? [breadcrumbSchema(breadcrumbs)] : []),
+      ...schemas,
+    ].map((schema) => ({
+      type: "application/ld+json",
+      children: JSON.stringify(schema),
+    })),
+  };
+}
+
+export function breadcrumbSchema(trail: { name: string; path: string }[]) {
+  const items = [{ name: "Accueil", path: "/" }, ...trail];
+  return {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: items.map((item, i) => ({
+      "@type": "ListItem",
+      position: i + 1,
+      name: item.name,
+      item: absoluteUrl(item.path),
+    })),
+  };
+}
+
+export function faqSchema(faqs: { question: string; answer: string }[]) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faqs.map((faq) => ({
+      "@type": "Question",
+      name: faq.question,
+      acceptedAnswer: { "@type": "Answer", text: faq.answer },
+    })),
+  };
+}
+
+export function serviceSchema({
+  name,
+  description,
+  path,
+  serviceType,
+}: {
+  name: string;
+  description: string;
+  path: string;
+  serviceType: string;
+}) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    name,
+    description,
+    serviceType,
+    url: absoluteUrl(path),
+    provider: { "@id": `${SITE_URL}/#organization` },
+    areaServed: [
+      { "@type": "City", name: "Casablanca" },
+      { "@type": "Country", name: "Maroc" },
     ],
   };
 }
@@ -48,7 +114,7 @@ export function seo({ title, description, path, image, type = "website" }: SeoIn
 export function localBusinessSchema() {
   return {
     "@context": "https://schema.org",
-    "@type": "LocalBusiness",
+    "@type": "ProfessionalService",
     "@id": `${SITE_URL}/#organization`,
     name: company.name,
     url: SITE_URL,
@@ -62,6 +128,7 @@ export function localBusinessSchema() {
       "@type": "PostalAddress",
       streetAddress: "144, Rue Mohamed Smiha, Res Jawharat Mohamed Smiha 6ème Étage N° 35",
       addressLocality: "Casablanca",
+      addressRegion: "Casablanca-Settat",
       addressCountry: "MA",
     },
     geo: {
@@ -69,6 +136,24 @@ export function localBusinessSchema() {
       latitude: company.geo.lat,
       longitude: company.geo.lng,
     },
-    areaServed: { "@type": "Country", name: "Maroc" },
+    hasMap: `https://www.google.com/maps/search/?api=1&query=${company.geo.lat},${company.geo.lng}`,
+    founder: { "@type": "Person", name: "Youssef Maadour", jobTitle: "CEO & Fondateur" },
+    areaServed: [
+      { "@type": "City", name: "Casablanca" },
+      { "@type": "City", name: "Rabat" },
+      { "@type": "City", name: "Marrakech" },
+      { "@type": "City", name: "Tanger" },
+      { "@type": "Country", name: "Maroc" },
+    ],
+    knowsAbout: [
+      "Production audiovisuelle",
+      "Production vidéo",
+      "Captation événementielle",
+      "Tournage drone",
+      "Shooting photo corporate",
+      "Communication digitale",
+      "Relations presse",
+      "Motion design",
+    ],
   };
 }

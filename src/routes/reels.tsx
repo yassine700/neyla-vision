@@ -9,6 +9,7 @@ export const Route = createFileRoute("/reels")({
     title: "Reels — Vidéos verticales | Neyla Production",
     description: "Découvrez les reels et vidéos verticales de Neyla Production : des images créées pour les marques et les événements.",
     path: "/reels",
+    breadcrumbs: [{ name: "Reels", path: "/reels" }],
   }),
   component: ReelsPage,
 });
