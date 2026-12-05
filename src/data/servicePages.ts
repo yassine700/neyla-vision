@@ -99,7 +99,7 @@ export const servicePages: ServicePage[] = [
     eyebrow: "Captation événementielle",
     h1: "Captation vidéo d'événements au Maroc",
     intro:
-      "Conférences, salons professionnels, soirées de gala, lancements de marque ou compétitions sportives : nous filmons vos événements en multi-caméras et livrons des contenus prêts à diffuser, parfois dès le jour même.",
+      "Conférences, salons professionnels, soirées de gala, lancements de marque ou compétitions sportives : nous filmons vos événements en multi-caméras et livrons des contenus prêts à diffuser sur vos réseaux et vos supports.",
     sections: [
       {
         title: "Aftermovies et best-of",
@@ -111,7 +111,7 @@ export const servicePages: ServicePage[] = [
       },
       {
         title: "Interviews et contenus à chaud",
-        text: "Interviews d'intervenants, de partenaires et de participants, et formats courts livrés pendant l'événement pour alimenter vos comptes en temps réel.",
+        text: "Interviews d'intervenants, de partenaires et de participants, et formats courts pensés pour vos réseaux sociaux.",
       },
     ],
     deliverables: [
@@ -119,7 +119,7 @@ export const servicePages: ServicePage[] = [
       "Live streaming",
       "Aftermovie et best-of",
       "Interviews sur place",
-      "Reels livrés le jour J",
+      "Reels pour les réseaux sociaux",
       "Couverture photo de l'événement",
     ],
     useCases: [
@@ -132,11 +132,6 @@ export const servicePages: ServicePage[] = [
     ],
     faqs: [
       devisFaq,
-      {
-        question: "Pouvez-vous livrer des vidéos pendant l'événement ?",
-        answer:
-          "Oui. Sur demande, un monteur travaille sur place pour livrer des reels et des best-of courts pendant l'événement, afin que vous puissiez publier en temps réel.",
-      },
       {
         question: "Combien de caméras faut-il prévoir ?",
         answer:
@@ -156,7 +151,7 @@ export const servicePages: ServicePage[] = [
     eyebrow: "Shooting photo",
     h1: "Shooting photo corporate à Casablanca",
     intro:
-      "Des images professionnelles qui donnent de la crédibilité à votre marque : portraits, photos d'équipe, produits, plats, espaces et événements, réalisés en studio mobile ou dans vos locaux.",
+      "Des images professionnelles qui donnent de la crédibilité à votre marque : portraits, photos d'équipe, produits, plats, espaces et événements, réalisés dans vos locaux ou sur le lieu de votre choix.",
     sections: [
       {
         title: "Portraits de dirigeants et photos d'équipe",
@@ -168,15 +163,15 @@ export const servicePages: ServicePage[] = [
       },
       {
         title: "Architecture, immobilier et événements",
-        text: "Valorisation de vos espaces, projets immobiliers et showrooms, et couverture photo de vos événements avec livraison rapide d'une première sélection.",
+        text: "Valorisation de vos espaces, projets immobiliers et showrooms, et couverture photo de vos événements.",
       },
     ],
     deliverables: [
       "Direction artistique et stylisme",
-      "Studio mobile et éclairage",
+      "Éclairage professionnel",
       "Retouche professionnelle",
       "Fichiers web et impression",
-      "Sélection express sous 24h",
+      "Sélection des meilleures images",
       "Droits d'usage adaptés",
     ],
     useCases: [
@@ -192,12 +187,7 @@ export const servicePages: ServicePage[] = [
       {
         question: "Pouvez-vous réaliser le shooting dans nos locaux ?",
         answer:
-          "Oui, nous venons avec un studio mobile (fonds et éclairage) pour réaliser les portraits et les photos produit directement dans vos bureaux, votre restaurant ou votre showroom.",
-      },
-      {
-        question: "Sous quel délai recevons-nous les photos ?",
-        answer:
-          "Une première sélection peut être livrée sous 24h. Les photos retouchées sont généralement livrées sous quelques jours ouvrés selon le volume.",
+          "Oui, nous nous déplaçons avec notre matériel pour réaliser les portraits et les photos produit directement dans vos bureaux, votre restaurant ou votre showroom.",
       },
       deplacementFaq,
     ],
@@ -290,14 +280,12 @@ export const servicePages: ServicePage[] = [
       "Dossiers de presse",
       "Relations journalistes",
       "Conférences de presse",
-      "Revue de presse",
     ],
     useCases: [
       "Lancement de produit",
       "Annonce institutionnelle",
       "Événement et salon",
       "Nomination et actualité d'entreprise",
-      "Communication de crise",
       "Visibilité d'un projet culturel ou sportif",
     ],
     faqs: [
