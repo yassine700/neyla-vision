@@ -37,7 +37,7 @@ export function Navbar() {
           />
         </Link>
 
-        <ul className="hidden items-center gap-7 lg:flex">
+        <ul className="hidden items-center gap-5 lg:flex xl:gap-7">
           {navLinks.map((link) => (
             <li key={link.to}>
               <Link
