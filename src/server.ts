@@ -78,7 +78,31 @@ function seoRedirect(request: Request): Response | null {
 
   if (!changed) return null;
   if (request.method !== "GET" && request.method !== "HEAD") return null;
-  return new Response(null, { status: 301, headers: { location: url.toString() } });
+  return new Response(null, {
+    status: 301,
+    headers: { location: url.toString(), "strict-transport-security": HSTS },
+  });
+}
+
+// HTTPS only, remembered by browsers for a year (flagged by the Semrush audit).
+const HSTS = "max-age=31536000";
+
+function withHsts(request: Request, response: Response): Response {
+  if (new URL(request.url).protocol !== "https:") return response;
+  if (response.headers.has("strict-transport-security")) return response;
+  try {
+    response.headers.set("strict-transport-security", HSTS);
+    return response;
+  } catch {
+    // Immutable headers: copy the response.
+    const headers = new Headers(response.headers);
+    headers.set("strict-transport-security", HSTS);
+    return new Response(response.body, {
+      status: response.status,
+      statusText: response.statusText,
+      headers,
+    });
+  }
 }
 
 export default {
@@ -89,7 +113,7 @@ export default {
     try {
       const handler = await getServerEntry();
       const response = await handler.fetch(request, env, ctx);
-      return await normalizeCatastrophicSsrResponse(response);
+      return withHsts(request, await normalizeCatastrophicSsrResponse(response));
     } catch (error) {
       console.error(error);
       return new Response(renderErrorPage(), {
