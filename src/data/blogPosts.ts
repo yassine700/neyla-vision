@@ -19,7 +19,9 @@ export type BlogPost = {
   body: BlogBlock[];
 };
 
-export const blogPosts: BlogPost[] = [
+import { extraPosts } from "./blogPostsExtra";
+
+const basePosts: BlogPost[] = [
   {
     slug: "film-institutionnel-maroc-guide",
     title: "Film institutionnel au Maroc : le guide pour réussir le vôtre",
@@ -207,6 +209,8 @@ export const blogPosts: BlogPost[] = [
     ],
   },
 ];
+
+export const blogPosts: BlogPost[] = [...basePosts, ...extraPosts];
 
 export function getBlogPost(slug: string) {
   return blogPosts.find((post) => post.slug === slug);
