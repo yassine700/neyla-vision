@@ -143,6 +143,8 @@ export function localBusinessSchema() {
       { "@type": "City", name: "Rabat" },
       { "@type": "City", name: "Marrakech" },
       { "@type": "City", name: "Tanger" },
+      { "@type": "City", name: "Agadir" },
+      { "@type": "City", name: "Fès" },
       { "@type": "Country", name: "Maroc" },
     ],
     knowsAbout: [

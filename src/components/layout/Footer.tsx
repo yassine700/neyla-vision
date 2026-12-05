@@ -3,6 +3,7 @@ import { Facebook, Instagram, Linkedin, Mail, MapPin, Music2, Phone, Youtube } f
 
 import { company, navLinks, socials } from "../../data/site";
 import { servicePages } from "../../data/servicePages";
+import { cityPages } from "../../data/cityPages";
 import { useContactInfo } from "../../lib/sanityContent";
 
 const socialIcons = {
@@ -19,7 +20,7 @@ export function Footer() {
 
   return (
     <footer className="border-t border-border bg-background">
-      <div className="mx-auto grid w-full max-w-7xl gap-12 px-5 py-16 md:grid-cols-2 lg:grid-cols-4">
+      <div className="mx-auto grid w-full max-w-7xl gap-12 px-5 py-16 md:grid-cols-3 lg:grid-cols-5">
         <div>
           <p className="font-display text-2xl font-bold tracking-widest">
             NEYLA <span className="text-primary">PRODUCTION</span>
@@ -86,6 +87,31 @@ export function Footer() {
                 </Link>
               </li>
             ))}
+          </ul>
+        </div>
+
+        <div>
+          <p className="label-eyebrow">Zones d'intervention</p>
+          <ul className="mt-4 space-y-2">
+            {cityPages.map((page) => (
+              <li key={page.slug}>
+                <Link
+                  to="/agence/$city"
+                  params={{ city: page.slug }}
+                  className="text-sm text-muted-foreground transition-colors hover:text-primary"
+                >
+                  {page.city}
+                </Link>
+              </li>
+            ))}
+            <li>
+              <Link
+                to="/agence"
+                className="text-sm text-muted-foreground transition-colors hover:text-primary"
+              >
+                Tout le Maroc
+              </Link>
+            </li>
           </ul>
         </div>
 
