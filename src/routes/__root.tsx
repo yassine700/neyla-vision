@@ -77,6 +77,8 @@ function ErrorComponent({ error, reset }: { error: Error; reset: () => void }) {
   );
 }
 
+// Trafic interne : ouvrir une fois https://neylaproduction.ma/?interne=1 sur un appareil de l'équipe
+// pour que Google Analytics le marque « internal » (?interne=0 pour annuler).
 const GA_MEASUREMENT_ID = "G-D0DM9QCB3T";
 const GOOGLE_FONTS_URL =
   "https://fonts.googleapis.com/css2?family=Urbanist:wght@400;600;700;800&family=Inter:wght@300;400;500;600&display=swap";
@@ -115,7 +117,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         children: `(function(){var l=document.createElement('link');l.rel='stylesheet';l.href='${GOOGLE_FONTS_URL}';document.head.appendChild(l);})();`,
       },
       {
-        children: `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${GA_MEASUREMENT_ID}');`,
+        children: `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());var neylaInterne=false;try{var q=new URLSearchParams(location.search).get('interne');if(q==='1')localStorage.setItem('neyla_interne','1');if(q==='0')localStorage.removeItem('neyla_interne');neylaInterne=localStorage.getItem('neyla_interne')==='1';}catch(e){}gtag('config','${GA_MEASUREMENT_ID}',neylaInterne?{traffic_type:'internal'}:{});`,
       },
     ],
     links: [
