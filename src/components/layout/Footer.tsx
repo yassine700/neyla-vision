@@ -2,6 +2,7 @@ import { Link } from "@tanstack/react-router";
 import { Facebook, Instagram, Linkedin, Mail, MapPin, Music2, Phone, Youtube } from "lucide-react";
 
 import { company, navLinks, socials } from "../../data/site";
+import { servicePages } from "../../data/servicePages";
 import { useContactInfo } from "../../lib/sanityContent";
 
 const socialIcons = {
@@ -18,7 +19,7 @@ export function Footer() {
 
   return (
     <footer className="border-t border-border bg-background">
-      <div className="mx-auto grid w-full max-w-7xl gap-12 px-5 py-16 md:grid-cols-3">
+      <div className="mx-auto grid w-full max-w-7xl gap-12 px-5 py-16 md:grid-cols-2 lg:grid-cols-4">
         <div>
           <p className="font-display text-2xl font-bold tracking-widest">
             NEYLA <span className="text-primary">PRODUCTION</span>
@@ -57,6 +58,31 @@ export function Footer() {
                   className="text-sm text-muted-foreground transition-colors hover:text-primary"
                 >
                   {link.label}
+                </Link>
+              </li>
+            ))}
+            <li>
+              <Link
+                to="/blog"
+                className="text-sm text-muted-foreground transition-colors hover:text-primary"
+              >
+                Blog
+              </Link>
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <p className="label-eyebrow">Services</p>
+          <ul className="mt-4 space-y-2">
+            {servicePages.map((page) => (
+              <li key={page.slug}>
+                <Link
+                  to="/services/$slug"
+                  params={{ slug: page.slug }}
+                  className="text-sm text-muted-foreground transition-colors hover:text-primary"
+                >
+                  {page.navLabel}
                 </Link>
               </li>
             ))}

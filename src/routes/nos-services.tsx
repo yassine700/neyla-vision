@@ -12,10 +12,11 @@ import { seo } from "../lib/seo";
 export const Route = createFileRoute("/nos-services")({
   head: () =>
     seo({
-      title: "Nos Services — Captation Vidéo & Motion Design | Neyla Production",
+      title: "Nos Services — Production Vidéo, Photo & Communication à Casablanca | Neyla Production",
       description:
         "Captation vidéo, shooting corporate, marketing digital et motion design à Casablanca. Une agence audiovisuelle complète pour vos projets au Maroc.",
       path: "/nos-services",
+      breadcrumbs: [{ name: "Nos Services", path: "/nos-services" }],
     }),
   component: ServicesPage,
 });

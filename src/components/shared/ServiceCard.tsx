@@ -3,6 +3,7 @@ import { motion } from "motion/react";
 import { Camera, Megaphone, Newspaper, Sparkles, Video, ArrowUpRight } from "lucide-react";
 
 import type { Service } from "../../data/site";
+import { servicePages } from "../../data/servicePages";
 
 const icons = {
   video: Video,
@@ -14,6 +15,7 @@ const icons = {
 
 export function ServiceCard({ service, index = 0 }: { service: Service; index?: number }) {
   const Icon = icons[service.icon];
+  const landing = servicePages.find((p) => p.serviceSlugs.includes(service.slug));
   return (
     <motion.article
       initial={{ opacity: 0, y: 24 }}
@@ -34,13 +36,24 @@ export function ServiceCard({ service, index = 0 }: { service: Service; index?: 
           </li>
         ))}
       </ul>
-      <Link
-        to="/contact"
-        className="mt-8 inline-flex items-center gap-2 font-display text-xs tracking-[0.18em] text-primary uppercase transition-colors hover:text-foreground"
-      >
-        Discuter du projet{" "}
-        <ArrowUpRight className="size-4 transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1" />
-      </Link>
+      {landing ? (
+        <Link
+          to="/services/$slug"
+          params={{ slug: landing.slug }}
+          className="mt-8 inline-flex items-center gap-2 font-display text-xs tracking-[0.18em] text-primary uppercase transition-colors hover:text-foreground"
+        >
+          En savoir plus{" "}
+          <ArrowUpRight className="size-4 transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1" />
+        </Link>
+      ) : (
+        <Link
+          to="/contact"
+          className="mt-8 inline-flex items-center gap-2 font-display text-xs tracking-[0.18em] text-primary uppercase transition-colors hover:text-foreground"
+        >
+          Discuter du projet{" "}
+          <ArrowUpRight className="size-4 transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1" />
+        </Link>
+      )}
     </motion.article>
   );
 }
