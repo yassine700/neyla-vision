@@ -35,14 +35,14 @@ export const servicePages: ServicePage[] = [
     slug: "production-video-casablanca",
     serviceSlugs: ["captation-video"],
     navLabel: "Production vidéo",
-    metaTitle: "Production Vidéo à Casablanca — Film Institutionnel & Publicitaire | Neyla Production",
+    metaTitle: "Boîte de Production Vidéo à Casablanca — Film Institutionnel & Pub | Neyla Production",
     metaDescription:
       "Agence de production vidéo à Casablanca : films institutionnels, spots publicitaires, vidéos corporate, interviews et motion design. Devis sous 24h partout au Maroc.",
     serviceType: "Production vidéo",
     eyebrow: "Production vidéo",
     h1: "Production vidéo à Casablanca",
     intro:
-      "Neyla Production conçoit et réalise vos films d'entreprise, spots publicitaires et contenus vidéo pour les marques, institutions et événements au Maroc. Une seule équipe gère votre projet de l'écriture à la livraison des masters.",
+      "Boîte de production audiovisuelle basée à Casablanca, Neyla Production conçoit et réalise vos films d'entreprise, spots publicitaires et contenus vidéo pour les marques, institutions et événements au Maroc. Une seule équipe gère votre projet de l'écriture à la livraison des masters.",
     sections: [
       {
         title: "Films institutionnels et corporate",
@@ -149,9 +149,9 @@ export const servicePages: ServicePage[] = [
     slug: "shooting-photo-corporate-casablanca",
     serviceSlugs: ["shooting-corporate"],
     navLabel: "Shooting photo",
-    metaTitle: "Shooting Photo Corporate à Casablanca — Portraits, Produits, Culinaire | Neyla Production",
+    metaTitle: "Photographe Corporate à Casablanca — Shooting Photo Entreprise | Neyla Production",
     metaDescription:
-      "Photographe corporate à Casablanca : portraits de dirigeants et d'équipes, photo produit, culinaire, immobilier et événementiel. Images professionnelles pour votre marque.",
+      "Photographe à Casablanca pour les entreprises : shooting photo corporate, portraits de dirigeants et d'équipes, photo produit, culinaire, immobilier et événementiel.",
     serviceType: "Photographie corporate",
     eyebrow: "Shooting photo",
     h1: "Shooting photo corporate à Casablanca",

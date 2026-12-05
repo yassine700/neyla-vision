@@ -19,6 +19,8 @@ import { Route as ReelsRouteImport } from './routes/reels'
 import { Route as TeamRouteImport } from './routes/team'
 import { Route as StudioIndexRouteImport } from './routes/studio.index'
 import { Route as ServicesSlugRouteImport } from './routes/services.$slug'
+import { Route as BlogIndexRouteImport } from './routes/blog.index'
+import { Route as BlogSlugRouteImport } from './routes/blog.$slug'
 import { Route as StudioSplatRouteImport } from './routes/studio.$'
 
 const IndexRoute = IndexRouteImport.update({
@@ -66,6 +68,16 @@ const StudioIndexRoute = StudioIndexRouteImport.update({
   path: '/studio/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const BlogIndexRoute = BlogIndexRouteImport.update({
+  id: '/blog/',
+  path: '/blog/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BlogSlugRoute = BlogSlugRouteImport.update({
+  id: '/blog/$slug',
+  path: '/blog/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ServicesSlugRoute = ServicesSlugRouteImport.update({
   id: '/services/$slug',
   path: '/services/$slug',
@@ -86,6 +98,8 @@ export interface FileRoutesByFullPath {
   '/nos-services': typeof NosServicesRoute
   '/reels': typeof ReelsRoute
   '/team': typeof TeamRoute
+  '/blog/$slug': typeof BlogSlugRoute
+  '/blog/': typeof BlogIndexRoute
   '/services/$slug': typeof ServicesSlugRoute
   '/studio/$': typeof StudioSplatRoute
   '/studio/': typeof StudioIndexRoute
@@ -99,6 +113,8 @@ export interface FileRoutesByTo {
   '/nos-services': typeof NosServicesRoute
   '/reels': typeof ReelsRoute
   '/team': typeof TeamRoute
+  '/blog/$slug': typeof BlogSlugRoute
+  '/blog': typeof BlogIndexRoute
   '/services/$slug': typeof ServicesSlugRoute
   '/studio/$': typeof StudioSplatRoute
   '/studio': typeof StudioIndexRoute
@@ -113,6 +129,8 @@ export interface FileRoutesById {
   '/nos-services': typeof NosServicesRoute
   '/reels': typeof ReelsRoute
   '/team': typeof TeamRoute
+  '/blog/$slug': typeof BlogSlugRoute
+  '/blog/': typeof BlogIndexRoute
   '/services/$slug': typeof ServicesSlugRoute
   '/studio/$': typeof StudioSplatRoute
   '/studio/': typeof StudioIndexRoute
@@ -128,6 +146,8 @@ export interface FileRouteTypes {
     | '/nos-services'
     | '/reels'
     | '/team'
+    | '/blog/$slug'
+    | '/blog/'
     | '/services/$slug'
     | '/studio/$'
     | '/studio/'
@@ -141,6 +161,8 @@ export interface FileRouteTypes {
     | '/nos-services'
     | '/reels'
     | '/team'
+    | '/blog/$slug'
+    | '/blog'
     | '/services/$slug'
     | '/studio/$'
     | '/studio'
@@ -154,6 +176,8 @@ export interface FileRouteTypes {
     | '/nos-services'
     | '/reels'
     | '/team'
+    | '/blog/$slug'
+    | '/blog/'
     | '/services/$slug'
     | '/studio/$'
     | '/studio/'
@@ -168,6 +192,8 @@ export interface RootRouteChildren {
   NosServicesRoute: typeof NosServicesRoute
   ReelsRoute: typeof ReelsRoute
   TeamRoute: typeof TeamRoute
+  BlogSlugRoute: typeof BlogSlugRoute
+  BlogIndexRoute: typeof BlogIndexRoute
   ServicesSlugRoute: typeof ServicesSlugRoute
   StudioSplatRoute: typeof StudioSplatRoute
   StudioIndexRoute: typeof StudioIndexRoute
@@ -238,6 +264,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof StudioIndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/blog/': {
+      id: '/blog/'
+      path: '/blog'
+      fullPath: '/blog/'
+      preLoaderRoute: typeof BlogIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/blog/$slug': {
+      id: '/blog/$slug'
+      path: '/blog/$slug'
+      fullPath: '/blog/$slug'
+      preLoaderRoute: typeof BlogSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/services/$slug': {
       id: '/services/$slug'
       path: '/services/$slug'
@@ -264,6 +304,8 @@ const rootRouteChildren: RootRouteChildren = {
   NosServicesRoute: NosServicesRoute,
   ReelsRoute: ReelsRoute,
   TeamRoute: TeamRoute,
+  BlogSlugRoute: BlogSlugRoute,
+  BlogIndexRoute: BlogIndexRoute,
   ServicesSlugRoute: ServicesSlugRoute,
   StudioSplatRoute: StudioSplatRoute,
   StudioIndexRoute: StudioIndexRoute,
