@@ -1,5 +1,5 @@
 import { Reveal } from "../shared/Reveal";
-import logo from "../../assets/neyla-logo.png";
+import logo from "../../assets/neyla-logo.webp";
 import { useAboutContent } from "../../lib/sanityContent";
 
 export function AboutIntro() {

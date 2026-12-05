@@ -1,0 +1,15 @@
+# Fichiers générés par le build (nom avec empreinte) : cache long et immuable.
+/assets/*.js
+  Cache-Control: public, max-age=31536000, immutable
+/assets/*.css
+  Cache-Control: public, max-age=31536000, immutable
+
+# Images du site (logos clients, portfolio, équipe) : 30 jours.
+/assets/nos-references/*
+  Cache-Control: public, max-age=2592000
+/assets/portfolio/*
+  Cache-Control: public, max-age=2592000
+/assets/team/*
+  Cache-Control: public, max-age=2592000
+/hero-poster*
+  Cache-Control: public, max-age=2592000
