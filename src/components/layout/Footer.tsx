@@ -64,10 +64,10 @@ export function Footer() {
             ))}
             <li>
               <Link
-                to="/blog"
+                to="/etudes-de-cas"
                 className="text-sm text-muted-foreground transition-colors hover:text-primary"
               >
-                Blog
+                Études de cas
               </Link>
             </li>
           </ul>
