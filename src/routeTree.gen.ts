@@ -20,6 +20,8 @@ import { Route as TeamRouteImport } from './routes/team'
 import { Route as StudioIndexRouteImport } from './routes/studio.index'
 import { Route as ServicesSlugRouteImport } from './routes/services.$slug'
 import { Route as BlogIndexRouteImport } from './routes/blog.index'
+import { Route as AgenceIndexRouteImport } from './routes/agence.index'
+import { Route as AgenceCityRouteImport } from './routes/agence.$city'
 import { Route as BlogSlugRouteImport } from './routes/blog.$slug'
 import { Route as StudioSplatRouteImport } from './routes/studio.$'
 
@@ -68,6 +70,16 @@ const StudioIndexRoute = StudioIndexRouteImport.update({
   path: '/studio/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AgenceIndexRoute = AgenceIndexRouteImport.update({
+  id: '/agence/',
+  path: '/agence/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AgenceCityRoute = AgenceCityRouteImport.update({
+  id: '/agence/$city',
+  path: '/agence/$city',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const BlogIndexRoute = BlogIndexRouteImport.update({
   id: '/blog/',
   path: '/blog/',
@@ -98,6 +110,8 @@ export interface FileRoutesByFullPath {
   '/nos-services': typeof NosServicesRoute
   '/reels': typeof ReelsRoute
   '/team': typeof TeamRoute
+  '/agence/$city': typeof AgenceCityRoute
+  '/agence/': typeof AgenceIndexRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/blog/': typeof BlogIndexRoute
   '/services/$slug': typeof ServicesSlugRoute
@@ -113,6 +127,8 @@ export interface FileRoutesByTo {
   '/nos-services': typeof NosServicesRoute
   '/reels': typeof ReelsRoute
   '/team': typeof TeamRoute
+  '/agence/$city': typeof AgenceCityRoute
+  '/agence': typeof AgenceIndexRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/blog': typeof BlogIndexRoute
   '/services/$slug': typeof ServicesSlugRoute
@@ -129,6 +145,8 @@ export interface FileRoutesById {
   '/nos-services': typeof NosServicesRoute
   '/reels': typeof ReelsRoute
   '/team': typeof TeamRoute
+  '/agence/$city': typeof AgenceCityRoute
+  '/agence/': typeof AgenceIndexRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/blog/': typeof BlogIndexRoute
   '/services/$slug': typeof ServicesSlugRoute
@@ -146,6 +164,8 @@ export interface FileRouteTypes {
     | '/nos-services'
     | '/reels'
     | '/team'
+    | '/agence/$city'
+    | '/agence/'
     | '/blog/$slug'
     | '/blog/'
     | '/services/$slug'
@@ -161,6 +181,8 @@ export interface FileRouteTypes {
     | '/nos-services'
     | '/reels'
     | '/team'
+    | '/agence/$city'
+    | '/agence'
     | '/blog/$slug'
     | '/blog'
     | '/services/$slug'
@@ -176,6 +198,8 @@ export interface FileRouteTypes {
     | '/nos-services'
     | '/reels'
     | '/team'
+    | '/agence/$city'
+    | '/agence/'
     | '/blog/$slug'
     | '/blog/'
     | '/services/$slug'
@@ -192,6 +216,8 @@ export interface RootRouteChildren {
   NosServicesRoute: typeof NosServicesRoute
   ReelsRoute: typeof ReelsRoute
   TeamRoute: typeof TeamRoute
+  AgenceCityRoute: typeof AgenceCityRoute
+  AgenceIndexRoute: typeof AgenceIndexRoute
   BlogSlugRoute: typeof BlogSlugRoute
   BlogIndexRoute: typeof BlogIndexRoute
   ServicesSlugRoute: typeof ServicesSlugRoute
@@ -264,6 +290,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof StudioIndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/agence/': {
+      id: '/agence/'
+      path: '/agence'
+      fullPath: '/agence/'
+      preLoaderRoute: typeof AgenceIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/agence/$city': {
+      id: '/agence/$city'
+      path: '/agence/$city'
+      fullPath: '/agence/$city'
+      preLoaderRoute: typeof AgenceCityRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/blog/': {
       id: '/blog/'
       path: '/blog'
@@ -304,6 +344,8 @@ const rootRouteChildren: RootRouteChildren = {
   NosServicesRoute: NosServicesRoute,
   ReelsRoute: ReelsRoute,
   TeamRoute: TeamRoute,
+  AgenceCityRoute: AgenceCityRoute,
+  AgenceIndexRoute: AgenceIndexRoute,
   BlogSlugRoute: BlogSlugRoute,
   BlogIndexRoute: BlogIndexRoute,
   ServicesSlugRoute: ServicesSlugRoute,

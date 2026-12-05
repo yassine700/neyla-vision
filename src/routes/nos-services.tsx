@@ -1,4 +1,4 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 
 import { PageHeader } from "../components/shared/PageHeader";
 import { ServiceCard } from "../components/shared/ServiceCard";
@@ -56,6 +56,19 @@ function ServicesPage() {
               </Reveal>
             ))}
           </div>
+        </div>
+      </section>
+
+      <section className="border-t border-border">
+        <div className="mx-auto w-full max-w-7xl px-5 py-12">
+          <p className="label-eyebrow">Partout au Maroc</p>
+          <p className="mt-4 max-w-3xl text-sm text-muted-foreground">
+            Basés à Casablanca, nous intervenons dans tout le Royaume.{" "}
+            <Link to="/agence" className="text-primary hover:underline">
+              Voir nos zones d'intervention
+            </Link>{" "}
+            : Marrakech, Rabat, Tanger, Agadir, Fès et ailleurs.
+          </p>
         </div>
       </section>
 
