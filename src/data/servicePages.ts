@@ -37,10 +37,10 @@ export const servicePages: ServicePage[] = [
     navLabel: "Production vidéo",
     metaTitle: "Boîte de Production Vidéo à Casablanca — Film Institutionnel & Pub | Neyla Production",
     metaDescription:
-      "Agence de production vidéo à Casablanca : films institutionnels, spots publicitaires, vidéos corporate, interviews et motion design. Devis sous 24h partout au Maroc.",
+      "Boîte de production audiovisuelle à Casablanca : films institutionnels, spots publicitaires, vidéos corporate, interviews et motion design. Devis sous 24h partout au Maroc.",
     serviceType: "Production vidéo",
     eyebrow: "Production vidéo",
-    h1: "Production vidéo à Casablanca",
+    h1: "Boîte de production vidéo à Casablanca",
     intro:
       "Boîte de production audiovisuelle basée à Casablanca, Neyla Production conçoit et réalise vos films d'entreprise, spots publicitaires et contenus vidéo pour les marques, institutions et événements au Maroc. Une seule équipe gère votre projet de l'écriture à la livraison des masters.",
     sections: [
@@ -144,12 +144,12 @@ export const servicePages: ServicePage[] = [
     slug: "shooting-photo-corporate-casablanca",
     serviceSlugs: ["shooting-corporate"],
     navLabel: "Shooting photo",
-    metaTitle: "Photographe Corporate à Casablanca — Shooting Photo Entreprise | Neyla Production",
+    metaTitle: "Photographe à Casablanca — Shooting Photo Corporate & Entreprise | Neyla Production",
     metaDescription:
       "Photographe à Casablanca pour les entreprises : shooting photo corporate, portraits de dirigeants et d'équipes, photo produit, culinaire, immobilier et événementiel.",
     serviceType: "Photographie corporate",
     eyebrow: "Shooting photo",
-    h1: "Shooting photo corporate à Casablanca",
+    h1: "Photographe professionnel à Casablanca",
     intro:
       "Des images professionnelles qui donnent de la crédibilité à votre marque : portraits, photos d'équipe, produits, plats, espaces et événements, réalisés dans vos locaux ou sur le lieu de votre choix.",
     sections: [
@@ -196,9 +196,9 @@ export const servicePages: ServicePage[] = [
     slug: "communication-digitale-casablanca",
     serviceSlugs: ["communication-digital"],
     navLabel: "Communication digitale",
-    metaTitle: "Agence de Communication Digitale à Casablanca — Social Media & Contenu | Neyla Production",
+    metaTitle: "Agence de Communication à Casablanca — Digital, Social Media & Contenu | Neyla Production",
     metaDescription:
-      "Agence de communication digitale à Casablanca : stratégie de contenu, community management, création vidéo et campagnes sponsorisées sur Instagram, TikTok, Facebook et LinkedIn.",
+      "Agence de communication digitale à Casablanca : stratégie de contenu, community manager, création vidéo et photo, campagnes sponsorisées sur Instagram, TikTok, Facebook et LinkedIn.",
     serviceType: "Communication digitale",
     eyebrow: "Communication digitale",
     h1: "Agence de communication digitale à Casablanca",

@@ -27,10 +27,10 @@ export const cityPages: CityPage[] = [
   {
     slug: "marrakech",
     city: "Marrakech",
-    metaTitle: "Agence de Communication & Production Vidéo à Marrakech | Neyla Production",
+    metaTitle: "Agence de Communication, Photographe & Production Vidéo à Marrakech | Neyla Production",
     metaDescription:
       "Production vidéo, captation d'événements, photographe et communication digitale à Marrakech : congrès, salons, hôtels et marques. Équipe Neyla Production, devis sous 24h.",
-    h1: "Agence de communication et production vidéo à Marrakech",
+    h1: "Agence de communication, photographe et production vidéo à Marrakech",
     intro:
       "Marrakech accueille une grande partie des congrès, salons et événements internationaux organisés au Maroc, ainsi que de nombreux hôtels et marques haut de gamme. Neyla Production y filme vos événements, réalise vos contenus de marque et vos photos, avec une équipe qui se déplace depuis Casablanca.",
     projects: ["Gitex Africa, le salon technologique organisé chaque année à Marrakech"],
@@ -165,10 +165,10 @@ export const cityPages: CityPage[] = [
   {
     slug: "tanger",
     city: "Tanger",
-    metaTitle: "Photographe & Production Vidéo à Tanger — Industrie, Salons, Événements | Neyla Production",
+    metaTitle: "Agence de Communication, Photographe & Production Vidéo à Tanger | Neyla Production",
     metaDescription:
-      "Photographe et production vidéo à Tanger : films industriels, salons automobiles, captation d'événements et communication digitale pour les entreprises du Nord. Devis sous 24h.",
-    h1: "Photographe et production vidéo à Tanger",
+      "Agence de communication, photographe et production vidéo à Tanger : films industriels, salons automobiles, captation d'événements et communication digitale pour les entreprises du Nord. Devis sous 24h.",
+    h1: "Agence de communication, photographe et production vidéo à Tanger",
     intro:
       "Tanger est devenue l'un des grands pôles industriels et logistiques du Maroc, avec son port, ses zones industrielles et son écosystème automobile. Neyla Production y réalise films d'entreprise, captations de salons et photos professionnelles, en se déplaçant depuis Casablanca.",
     projects: ["Salon automobile de Tanger"],
@@ -232,10 +232,10 @@ export const cityPages: CityPage[] = [
   {
     slug: "agadir",
     city: "Agadir",
-    metaTitle: "Agence de Communication & Production Vidéo à Agadir | Neyla Production",
+    metaTitle: "Agence de Communication, Photographe & Production Vidéo à Agadir | Neyla Production",
     metaDescription:
       "Production vidéo, photographe et communication digitale à Agadir et dans le Souss : hôtels, agro-industrie, événements et marques. Équipe Neyla Production, devis sous 24h.",
-    h1: "Agence de communication et production vidéo à Agadir",
+    h1: "Agence de communication, photographe et production vidéo à Agadir",
     intro:
       "Entre son activité touristique, son agriculture tournée vers l'export et ses entreprises du Souss-Massa, Agadir a besoin d'images qui valorisent autant des établissements que des savoir-faire. Neyla Production s'y déplace pour vos films, vos photos et la couverture de vos événements.",
     projects: [],
@@ -294,10 +294,10 @@ export const cityPages: CityPage[] = [
   {
     slug: "fes",
     city: "Fès",
-    metaTitle: "Agence de Communication & Production Vidéo à Fès | Neyla Production",
+    metaTitle: "Agence de Communication, Photographe & Production Vidéo à Fès | Neyla Production",
     metaDescription:
       "Production vidéo, photographe et communication à Fès : patrimoine, artisanat, universités, hôtels et événements culturels. Équipe Neyla Production, devis sous 24h.",
-    h1: "Agence de communication et production vidéo à Fès",
+    h1: "Agence de communication, photographe et production vidéo à Fès",
     intro:
       "Avec sa médina classée au patrimoine mondial de l'UNESCO, ses universités, son artisanat et ses festivals, Fès offre un cadre unique pour raconter une marque, un établissement ou un événement. Neyla Production s'y déplace pour vos vidéos, vos photos et votre communication.",
     projects: [],
