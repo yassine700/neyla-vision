@@ -163,7 +163,7 @@ export const siteSettings = defineType({
       title: "Téléphone secondaire",
       type: "string",
       group: "contact",
-      initialValue: "+212 665 36 26 73",
+      initialValue: "+212 665 35 26 73",
     }),
     defineField({
       name: "email",
