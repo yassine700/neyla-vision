@@ -495,4 +495,142 @@ export const extraPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "photographe-professionnel-casablanca",
+    title: "Photographe professionnel à Casablanca : bien le choisir pour votre entreprise",
+    metaTitle: "Photographe Professionnel à Casablanca : Guide pour Entreprises | Neyla Production",
+    metaDescription:
+      "Portraits d'équipe, photos de produits, événements, locaux : comment choisir un photographe professionnel à Casablanca, préparer la séance et utiliser les images.",
+    excerpt:
+      "Spécialité, portfolio, préparation, droits d'utilisation et livraison : les points à vérifier avant de réserver un photographe pour votre entreprise à Casablanca.",
+    datePublished: "2026-12-07",
+    readingMinutes: 5,
+    relatedService: { slug: "shooting-photo-corporate-casablanca", label: "Shooting photo corporate à Casablanca" },
+    body: [
+      {
+        type: "p",
+        text: "Une photo de mauvaise qualité sur un site, une plaquette ou un profil LinkedIn donne une image d'amateurisme, même quand l'entreprise est sérieuse. À Casablanca, l'offre de photographes est large, du spécialiste du mariage au studio produit. Pour une entreprise, le bon choix dépend d'abord de ce que vous voulez montrer et de l'endroit où les images seront utilisées.",
+      },
+      { type: "h2", text: "Quel type de photographe pour quel besoin ?" },
+      {
+        type: "list",
+        items: [
+          "Portraits de dirigeants et d'équipe : pour le site, LinkedIn, la presse et les documents commerciaux",
+          "Photos de locaux et d'activité : bureaux, usine, chantier, équipes au travail",
+          "Photos de produits : catalogue, e-commerce, packaging, fond neutre ou mise en scène",
+          "Reportage d'événement : conférence, salon, inauguration, soirée de marque",
+          "Photo culinaire ou immobilière : restaurants, hôtels, biens à vendre ou à louer",
+        ],
+      },
+      {
+        type: "p",
+        text: "Chaque spécialité demande un savoir-faire différent. Un photographe d'événement sait anticiper les moments clés sans gêner les intervenants ; un photographe produit maîtrise l'éclairage en studio et la retouche fine. Demandez des exemples dans votre domaine plutôt qu'un portfolio général.",
+      },
+      { type: "h2", text: "Les points à vérifier avant de réserver" },
+      {
+        type: "list",
+        items: [
+          "Des réalisations récentes, proches de votre projet",
+          "Le matériel d'éclairage, indispensable pour des portraits en intérieur",
+          "Le nombre de photos livrées, retouchées ou non",
+          "Le délai et le format de livraison (haute définition, formats web, réseaux sociaux)",
+          "Les droits d'utilisation : site, publicité, presse, durée",
+          "La possibilité d'ajouter une courte vidéo pendant la même séance",
+        ],
+      },
+      { type: "h2", text: "Préparer la séance" },
+      {
+        type: "p",
+        text: "Une bonne séance se prépare. Listez les photos dont vous avez besoin et leur usage : une bannière horizontale pour le site n'a pas le même cadrage qu'un portrait vertical pour Instagram. Prévoyez un planning de passage pour les portraits d'équipe, rangez les espaces qui apparaîtront à l'image et choisissez des tenues cohérentes avec votre image de marque. Désignez une personne de votre côté pour accompagner le photographe.",
+      },
+      { type: "h2", text: "Sur place ou en studio ?" },
+      {
+        type: "p",
+        text: "Photographier dans vos locaux montre votre réalité et rassure vos clients. Le studio offre un rendu homogène, utile pour un catalogue produit ou des portraits sur fond uni. Beaucoup d'entreprises combinent les deux : un fond neutre pour les portraits officiels, et des photos en situation pour raconter l'activité.",
+      },
+      { type: "h2", text: "Après la séance : bien utiliser vos photos" },
+      {
+        type: "p",
+        text: "Renommez les fichiers avec des mots clairs, ajoutez un texte alternatif sur votre site et compressez les images pour le web : cela aide votre référencement et la vitesse de vos pages. Gardez les originaux en haute définition pour l'impression et la presse.",
+      },
+      {
+        type: "p",
+        text: "Neyla Production réalise des shootings photo pour les entreprises à Casablanca et dans tout le Maroc : portraits, locaux, produits et événements. Décrivez-nous votre besoin pour recevoir un devis sous 24h ouvrées.",
+      },
+    ],
+  },
+  {
+    slug: "choisir-agence-communication-casablanca",
+    title: "Agence de communication à Casablanca : comment choisir la bonne",
+    metaTitle: "Choisir une Agence de Communication à Casablanca : Guide | Neyla Production",
+    metaDescription:
+      "Agence globale, digitale ou spécialisée ? Les critères pour choisir une agence de communication à Casablanca, les questions à poser et les erreurs à éviter.",
+    excerpt:
+      "Définir son besoin, comparer les types d'agences, lire un devis et démarrer la collaboration : le guide pour choisir une agence de communication à Casablanca.",
+    datePublished: "2026-12-07",
+    readingMinutes: 6,
+    relatedService: { slug: "communication-digitale-casablanca", label: "Communication digitale à Casablanca" },
+    body: [
+      {
+        type: "p",
+        text: "Casablanca concentre une grande partie des agences de communication du Maroc. Elles n'offrent pas toutes les mêmes services, et une agence excellente pour une grande campagne télévisée peut être mal adaptée à une PME qui veut développer ses réseaux sociaux. Avant de comparer des devis, il faut clarifier ce que vous attendez.",
+      },
+      { type: "h2", text: "Commencez par votre besoin" },
+      {
+        type: "list",
+        items: [
+          "Lancer une marque ou un produit : identité, messages, campagne",
+          "Être plus visible en ligne : réseaux sociaux, site, référencement",
+          "Produire des contenus : vidéos, photos, articles",
+          "Couvrir un événement : captation, aftermovie, relais en direct",
+          "Gagner en notoriété auprès des médias : relations presse",
+        ],
+      },
+      {
+        type: "p",
+        text: "Écrivez en quelques lignes votre objectif, votre public, votre calendrier et un ordre de grandeur de budget. Ce brief simple vous fera gagner du temps et permettra de comparer les propositions sur une même base.",
+      },
+      { type: "h2", text: "Les différents types d'agences" },
+      {
+        type: "p",
+        text: "Une agence globale gère la stratégie et coordonne tous les canaux. Une agence digitale se concentre sur le web et les réseaux sociaux. Une agence spécialisée maîtrise un métier en profondeur : production audiovisuelle, relations presse, événementiel. Une agence qui produit elle-même ses vidéos et ses photos évite les intermédiaires et garde la cohérence entre le message et les contenus.",
+      },
+      { type: "h2", text: "Les critères de choix" },
+      {
+        type: "list",
+        items: [
+          "Des réalisations concrètes et des références dans votre secteur",
+          "Une équipe identifiée : qui fera le travail, qui sera votre interlocuteur",
+          "Une bonne compréhension de votre marché, au Maroc et en arabe, en français ou en anglais selon votre public",
+          "Des délais de production réalistes et tenus",
+          "Une façon claire de mesurer les résultats",
+        ],
+      },
+      { type: "h2", text: "Les questions à poser lors du premier rendez-vous" },
+      {
+        type: "list",
+        items: [
+          "Pouvez-vous me montrer un projet comparable au mien ?",
+          "Qu'est-ce qui est réalisé en interne, et qu'est-ce qui est sous-traité ?",
+          "Combien d'allers-retours de modification sont prévus ?",
+          "À qui appartiennent les fichiers, les comptes et les contenus produits ?",
+          "Comment et à quelle fréquence me rendez-vous compte des résultats ?",
+        ],
+      },
+      { type: "h2", text: "Les erreurs à éviter" },
+      {
+        type: "p",
+        text: "Choisir uniquement sur le prix conduit souvent à des contenus à refaire. Signer un contrat long sans période test vous enferme si la collaboration ne fonctionne pas. Et confier vos comptes de réseaux sociaux sans en garder l'accès administrateur vous met en difficulté le jour où vous changez de prestataire.",
+      },
+      { type: "h2", text: "Démarrer la collaboration" },
+      {
+        type: "p",
+        text: "Commencez par un premier projet bien défini : une vidéo, une série de publications ou la couverture d'un événement. Il vous permettra de juger la qualité, la réactivité et la relation avant d'engager un accompagnement plus large.",
+      },
+      {
+        type: "p",
+        text: "Neyla Production est une agence de communication et de production audiovisuelle basée à Casablanca : vidéo, photo, réseaux sociaux et relations presse, réalisés par notre propre équipe. Consultez nos études de cas, puis présentez-nous votre projet pour un devis sous 24h ouvrées.",
+      },
+    ],
+  },
 ];
