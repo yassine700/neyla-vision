@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { ArrowUpRight, Mail, MapPin, Phone } from "lucide-react";
+import { ArrowUpRight, Clock, Mail, MapPin, Phone } from "lucide-react";
 
 import { PageHeader } from "../components/shared/PageHeader";
 import { ContactForm } from "../components/shared/ContactForm";
@@ -54,6 +54,10 @@ function ContactPage() {
                   </a>
                 </li>
               ))}
+              <li className="flex gap-4">
+                <Clock className="mt-0.5 size-5 shrink-0 text-primary" />
+                <span className="text-muted-foreground">Du lundi au samedi, de 9h à 18h</span>
+              </li>
               <li className="flex gap-4">
                 <Mail className="mt-0.5 size-5 shrink-0 text-primary" />
                 <a
