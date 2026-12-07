@@ -24,7 +24,7 @@ export const navLinks = [
 export const socials = [
   {
     label: "Facebook",
-    href: "https://www.facebook.com/profile.php?id=61585832632916",
+    href: "https://www.facebook.com/1714173428617206",
     icon: "facebook",
   },
   { label: "Instagram", href: "https://www.instagram.com/neylaproduction", icon: "instagram" },

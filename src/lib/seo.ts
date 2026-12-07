@@ -129,8 +129,17 @@ export function localBusinessSchema() {
       streetAddress: "144, Rue Mohamed Smiha, Res Jawharat Mohamed Smiha 6ème Étage N° 35",
       addressLocality: "Casablanca",
       addressRegion: "Casablanca-Settat",
+      postalCode: "20090",
       addressCountry: "MA",
     },
+    openingHoursSpecification: [
+      {
+        "@type": "OpeningHoursSpecification",
+        dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+        opens: "09:00",
+        closes: "18:00",
+      },
+    ],
     geo: {
       "@type": "GeoCoordinates",
       latitude: company.geo.lat,

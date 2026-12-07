@@ -16,7 +16,9 @@ const socialIcons = {
 
 export function Footer() {
   const { data: contact } = useContactInfo();
-  const phones = [contact.phonePrimary, contact.phoneSecondary].filter(Boolean);
+  const phones = [contact.phonePrimary, contact.phoneSecondary, ...company.phones.slice(2)].filter(
+    (phone, index, all) => Boolean(phone) && all.indexOf(phone) === index,
+  );
 
   return (
     <footer className="border-t border-border bg-background">
