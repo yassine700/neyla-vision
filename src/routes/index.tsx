@@ -17,9 +17,9 @@ import { seo } from "../lib/seo";
 export const Route = createFileRoute("/")({
   head: () =>
     seo({
-      title: "Neyla Production — Agence Audiovisuelle & Digitale à Casablanca",
+      title: "Agence de Communication & Production Audiovisuelle à Casablanca | Neyla Production",
       description:
-        "Agence de production audiovisuelle à Casablanca : captation vidéo, shooting corporate, marketing digital et motion design pour les marques et institutions au Maroc.",
+        "Agence de communication et boîte de production audiovisuelle à Casablanca : vidéo, photographe, réseaux sociaux, motion design et relations presse, partout au Maroc.",
       path: "/",
     }),
   component: HomePage,

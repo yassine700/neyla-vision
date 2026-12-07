@@ -32,7 +32,7 @@ const basePosts: BlogPost[] = [
       "Définition, objectifs, étapes de production et erreurs à éviter : tout ce qu'il faut savoir avant de lancer le film institutionnel de votre entreprise.",
     datePublished: "2026-12-05",
     readingMinutes: 6,
-    relatedService: { slug: "production-video-casablanca", label: "Production vidéo à Casablanca" },
+    relatedService: { slug: "production-video-casablanca", label: "Boîte de production vidéo à Casablanca" },
     body: [
       {
         type: "p",
@@ -97,7 +97,7 @@ const basePosts: BlogPost[] = [
       "Portfolio, équipe, devis, droits d'utilisation et délais : sept critères concrets pour comparer les agences et choisir le bon partenaire vidéo.",
     datePublished: "2026-12-05",
     readingMinutes: 5,
-    relatedService: { slug: "production-video-casablanca", label: "Production vidéo à Casablanca" },
+    relatedService: { slug: "production-video-casablanca", label: "Boîte de production vidéo à Casablanca" },
     body: [
       {
         type: "p",

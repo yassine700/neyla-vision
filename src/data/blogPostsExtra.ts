@@ -201,7 +201,7 @@ export const extraPosts: BlogPost[] = [
       "Choix des plats, lumière, stylisme, photos d'ambiance et formats : comment préparer un shooting culinaire qui donne faim et remplit votre salle.",
     datePublished: "2026-12-05",
     readingMinutes: 5,
-    relatedService: { slug: "shooting-photo-corporate-casablanca", label: "Shooting photo professionnel" },
+    relatedService: { slug: "shooting-photo-corporate-casablanca", label: "Photographe professionnel à Casablanca" },
     body: [
       {
         type: "p",
@@ -377,7 +377,7 @@ export const extraPosts: BlogPost[] = [
       "Objectifs, réseaux à privilégier, ligne éditoriale, calendrier et indicateurs : une méthode simple pour des réseaux sociaux qui servent vraiment votre activité.",
     datePublished: "2026-12-05",
     readingMinutes: 6,
-    relatedService: { slug: "communication-digitale-casablanca", label: "Communication digitale" },
+    relatedService: { slug: "communication-digitale-casablanca", label: "Agence de communication à Casablanca" },
     body: [
       {
         type: "p",
@@ -505,7 +505,7 @@ export const extraPosts: BlogPost[] = [
       "Spécialité, portfolio, préparation, droits d'utilisation et livraison : les points à vérifier avant de réserver un photographe pour votre entreprise à Casablanca.",
     datePublished: "2026-12-07",
     readingMinutes: 5,
-    relatedService: { slug: "shooting-photo-corporate-casablanca", label: "Shooting photo corporate à Casablanca" },
+    relatedService: { slug: "shooting-photo-corporate-casablanca", label: "Photographe professionnel à Casablanca" },
     body: [
       {
         type: "p",
@@ -569,7 +569,7 @@ export const extraPosts: BlogPost[] = [
       "Définir son besoin, comparer les types d'agences, lire un devis et démarrer la collaboration : le guide pour choisir une agence de communication à Casablanca.",
     datePublished: "2026-12-07",
     readingMinutes: 6,
-    relatedService: { slug: "communication-digitale-casablanca", label: "Communication digitale à Casablanca" },
+    relatedService: { slug: "communication-digitale-casablanca", label: "Agence de communication à Casablanca" },
     body: [
       {
         type: "p",
@@ -643,7 +643,7 @@ export const extraPosts: BlogPost[] = [
       "Les fourchettes de prix pratiquées au Maroc pour un film d'entreprise, une captation, du motion design, un shooting photo ou des relations presse, et les critères qui font varier le budget.",
     datePublished: "2026-12-07",
     readingMinutes: 6,
-    relatedService: { slug: "production-video-casablanca", label: "Production vidéo à Casablanca" },
+    relatedService: { slug: "production-video-casablanca", label: "Boîte de production vidéo à Casablanca" },
     body: [
       {
         type: "p",
