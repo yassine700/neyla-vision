@@ -636,11 +636,11 @@ export const extraPosts: BlogPost[] = [
   {
     slug: "prix-production-video-maroc",
     title: "Combien coûte une vidéo au Maroc ? Guide des prix 2026",
-    metaTitle: "Prix d'une Vidéo au Maroc en 2026 : Film, Captation, Motion, Photo | Neyla Production",
+    metaTitle: "Prix Vidéo, Photo et Relations Presse au Maroc en 2026 | Neyla Production",
     metaDescription:
-      "Film institutionnel, captation d'événement, motion design, shooting photo : les fourchettes de prix observées au Maroc en 2026 et ce qui fait varier un devis.",
+      "Film institutionnel, captation, motion design, shooting photo, relations presse : les fourchettes de prix observées au Maroc en 2026 et ce qui fait varier un devis.",
     excerpt:
-      "Les fourchettes de prix pratiquées au Maroc pour un film d'entreprise, une captation, une vidéo en motion design ou un shooting photo, et les critères qui font varier le budget.",
+      "Les fourchettes de prix pratiquées au Maroc pour un film d'entreprise, une captation, du motion design, un shooting photo ou des relations presse, et les critères qui font varier le budget.",
     datePublished: "2026-12-07",
     readingMinutes: 6,
     relatedService: { slug: "production-video-casablanca", label: "Production vidéo à Casablanca" },
@@ -689,6 +689,15 @@ export const extraPosts: BlogPost[] = [
         type: "p",
         text: "Une séance courte démarre à quelques milliers de dirhams (environ 2 500 DH pour deux heures chez de nombreux photographes). Un shooting corporate d'une demi-journée ou d'une journée, avec éclairage, portraits d'équipe et photos des locaux, coûte davantage selon le nombre de photos retouchées et les droits d'utilisation.",
       },
+      { type: "h2", text: "Relations presse" },
+      {
+        type: "p",
+        text: "Les agences de relations presse publient rarement leurs tarifs au Maroc : elles facturent soit à l'action (un communiqué rédigé et diffusé, un dossier de presse, une conférence de presse), soit au forfait mensuel pour un accompagnement suivi. Le prix dépend du nombre de communiqués, des médias visés (presse écrite, web, radio, télévision, en arabe, en français ou en anglais), des relances auprès des journalistes et du suivi des retombées.",
+      },
+      {
+        type: "p",
+        text: "Pour vous situer : recruter un attaché de presse en interne représente un salaire brut d'environ 7 500 à 18 000 DH par mois selon l'expérience, hors charges. Externaliser auprès d'une agence permet de bénéficier d'un carnet de contacts journalistes déjà constitué, et de ne payer que les actions dont vous avez besoin.",
+      },
       { type: "h2", text: "Ce qui fait varier un devis" },
       {
         type: "list",
@@ -708,7 +717,7 @@ export const extraPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "Neyla Production réalise films d'entreprise, captations, motion design et shootings photo à Casablanca et dans tout le Maroc. Envoyez-nous votre brief : vous recevez un devis détaillé sous 24h ouvrées.",
+        text: "Neyla Production réalise films d'entreprise, captations, motion design, shootings photo et relations presse à Casablanca et dans tout le Maroc. Envoyez-nous votre brief : vous recevez un devis détaillé sous 24h ouvrées.",
       },
     ],
   },
