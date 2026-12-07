@@ -50,7 +50,7 @@ export const siteData: SiteData = {
     name: "Neyla Production",
     address: "144, RUE MOHAMED SMIHA, RES JAWHARAT MOHAMED SMIHA 6ème ETAGE N° 35 CASABLANCA",
     email: "Contact@neylaproduction.ma",
-    phones: ["+212 663 66 88 17", "+212 665 36 26 73", "+212 770 22 33 11"],
+    phones: ["+212 663 66 88 17", "+212 665 35 26 73", "+212 770 22 33 11"],
   },
   heroVideo: {
     url: "https://vimeo.com/1221114282?fl=ip&fe=ec",
