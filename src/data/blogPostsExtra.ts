@@ -633,4 +633,83 @@ export const extraPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "prix-production-video-maroc",
+    title: "Combien coûte une vidéo au Maroc ? Guide des prix 2026",
+    metaTitle: "Prix d'une Vidéo au Maroc en 2026 : Film, Captation, Motion, Photo | Neyla Production",
+    metaDescription:
+      "Film institutionnel, captation d'événement, motion design, shooting photo : les fourchettes de prix observées au Maroc en 2026 et ce qui fait varier un devis.",
+    excerpt:
+      "Les fourchettes de prix pratiquées au Maroc pour un film d'entreprise, une captation, une vidéo en motion design ou un shooting photo, et les critères qui font varier le budget.",
+    datePublished: "2026-12-07",
+    readingMinutes: 6,
+    relatedService: { slug: "production-video-casablanca", label: "Production vidéo à Casablanca" },
+    body: [
+      {
+        type: "p",
+        text: "« Combien coûte une vidéo ? » est la première question de la plupart de nos clients. La réponse honnête est : cela dépend. Pour vous aider à préparer votre budget, nous avons rassemblé les fourchettes de prix que les studios et agences affichent publiquement au Maroc en 2026, et les critères qui font monter ou baisser un devis.",
+      },
+      {
+        type: "p",
+        text: "Ces montants sont indicatifs, hors taxes, et reflètent le marché, pas un tarif Neyla Production. Chaque projet fait l'objet d'un devis détaillé.",
+      },
+      { type: "h2", text: "Film institutionnel et vidéo d'entreprise" },
+      {
+        type: "list",
+        items: [
+          "Vidéo courte pour les réseaux sociaux (30 à 60 secondes) : environ 3 000 à 5 000 DH",
+          "Film d'entreprise de 1 à 3 minutes : en général 8 000 à 25 000 DH",
+          "Spot publicitaire avec tournage et post-production complète : de 15 000 DH à plus de 60 000 DH",
+        ],
+      },
+      {
+        type: "p",
+        text: "L'écart s'explique par le nombre de jours de tournage, l'écriture, les interviews, le nombre de lieux, le drone, l'étalonnage et la voix off. Un film institutionnel complet demande souvent 3 à 5 semaines, de l'écriture à la livraison.",
+      },
+      { type: "h2", text: "Captation d'événement" },
+      {
+        type: "list",
+        items: [
+          "Une journée de tournage avec montage simple : environ 5 000 à 15 000 DH",
+          "Avec drone, plusieurs caméras ou étalonnage soigné : environ 15 000 à 30 000 DH",
+          "Live streaming, plusieurs jours ou plusieurs salles : sur devis, selon le dispositif",
+        ],
+      },
+      {
+        type: "p",
+        text: "Le prix dépend surtout de la durée de l'événement, du nombre de cadreurs, des livrables attendus (aftermovie, interviews, intégrale des conférences, contenus pour les réseaux sociaux) et du délai de livraison.",
+      },
+      { type: "h2", text: "Vidéo en motion design" },
+      {
+        type: "p",
+        text: "Une vidéo animée démarre généralement autour de 5 000 DH pour un format court et simple. Le budget augmente avec la durée, l'écriture du script, la création d'illustrations sur mesure, la voix off professionnelle et les déclinaisons en plusieurs langues. Comptez une à deux semaines pour une vidéo simple.",
+      },
+      { type: "h2", text: "Shooting photo professionnel" },
+      {
+        type: "p",
+        text: "Une séance courte démarre à quelques milliers de dirhams (environ 2 500 DH pour deux heures chez de nombreux photographes). Un shooting corporate d'une demi-journée ou d'une journée, avec éclairage, portraits d'équipe et photos des locaux, coûte davantage selon le nombre de photos retouchées et les droits d'utilisation.",
+      },
+      { type: "h2", text: "Ce qui fait varier un devis" },
+      {
+        type: "list",
+        items: [
+          "Le nombre de jours de tournage et la taille de l'équipe",
+          "Le matériel : drone, éclairage, plusieurs caméras, son",
+          "La post-production : montage, étalonnage, motion design, sous-titres",
+          "Les déplacements hors de Casablanca",
+          "Les droits d'utilisation : réseaux sociaux, publicité payante, télévision",
+          "Le délai de livraison demandé",
+        ],
+      },
+      { type: "h2", text: "Comment obtenir un devis juste" },
+      {
+        type: "p",
+        text: "Préparez un brief court : objectif, public, durée souhaitée, lieux, date et budget approximatif. Demandez un devis détaillé qui précise l'équipe, les journées, les livrables et le nombre d'allers-retours de modification inclus. Comparer deux devis n'a de sens que s'ils décrivent le même dispositif.",
+      },
+      {
+        type: "p",
+        text: "Neyla Production réalise films d'entreprise, captations, motion design et shootings photo à Casablanca et dans tout le Maroc. Envoyez-nous votre brief : vous recevez un devis détaillé sous 24h ouvrées.",
+      },
+    ],
+  },
 ];
