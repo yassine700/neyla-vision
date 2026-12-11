@@ -101,11 +101,11 @@ export const caseStudies: CaseStudy[] = [
     id: "marathon-run-to-morrow-2026",
     title: "Marathon Run to Morrow 2026 : couverture complète de la course",
     client: "Organisateur du Marathon Run to Morrow",
-    city: "Maroc",
+    city: "Bouskoura",
     year: 2026,
     services: ["Captation d'événement", "Drone", "Aftermovie", "Réseaux sociaux"],
     intro:
-      "Pour l'édition 2026 du Marathon Run to Morrow, Neyla Production a assuré la couverture complète de la course : captation, drone, contenus pour les réseaux sociaux et aftermovie.",
+      "Pour l'édition 2026 du Marathon Run to Morrow à Bouskoura, Neyla Production a assuré la couverture complète de la course : captation, drone, contenus pour les réseaux sociaux et aftermovie.",
     challenge:
       "Comme pour toute course, l'enjeu était de suivre des coureurs en mouvement sur un long parcours, tout en captant l'énergie du départ, l'effort et l'émotion des arrivées.",
     solution:
