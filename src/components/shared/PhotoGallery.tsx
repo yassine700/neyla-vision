@@ -2,34 +2,32 @@ import { AnimatePresence, motion } from "motion/react";
 import { ChevronLeft, ChevronRight, X } from "lucide-react";
 import { useCallback, useEffect, useMemo, useState } from "react";
 
-import { siteData } from "../../data/siteData";
+import { photoThemes } from "../../data/photoThemes";
 
-const categories = [
-  { slug: "all", label: "Tous" },
-  { slug: "evenementiel", label: "Événementiel" },
-  { slug: "institutionnelle", label: "Institutionnel" },
-  { slug: "culinaire", label: "Culinaire" },
-  { slug: "immobilier", label: "Immobilier" },
-] as const;
-
-type Slug = (typeof categories)[number]["slug"];
+type Photo = { src: string; label: string; alt: string };
 
 export function PhotoGallery() {
-  const [filter, setFilter] = useState<Slug>("all");
+  const [filter, setFilter] = useState<string>("all");
   const [index, setIndex] = useState<number | null>(null);
 
-  const photos = useMemo(() => {
-    const p = siteData.portfolio;
-    const entries: { src: string; label: string }[] = [];
-    const push = (list: string[], label: string) =>
-      list.forEach((src) => entries.push({ src, label }));
-    if (filter === "all" || filter === "evenementiel") push(p.evenementiel, "Événementiel");
-    if (filter === "all" || filter === "institutionnelle")
-      push(p.institutionnelle, "Institutionnel");
-    if (filter === "all" || filter === "culinaire") push(p.culinaire, "Culinaire");
-    if (filter === "all" || filter === "immobilier") push(p.immobilier, "Immobilier");
-    return entries;
+  // Thèmes visibles : tous, ou celui choisi. Les photos sont numérotées à la suite
+  // pour que la visionneuse passe d'un thème à l'autre.
+  const sections = useMemo(() => {
+    const visible = filter === "all" ? photoThemes : photoThemes.filter((t) => t.slug === filter);
+    let offset = 0;
+    return visible.map((theme) => {
+      const photos: Photo[] = theme.photos.map((src) => ({
+        src,
+        label: theme.label,
+        alt: `${theme.alt} — Neyla Production`,
+      }));
+      const section = { theme, photos, offset };
+      offset += photos.length;
+      return section;
+    });
   }, [filter]);
+
+  const photos = useMemo(() => sections.flatMap((s) => s.photos), [sections]);
 
   const close = useCallback(() => setIndex(null), []);
   const prev = useCallback(
@@ -61,7 +59,7 @@ export function PhotoGallery() {
   return (
     <>
       <div className="mb-8 flex flex-wrap gap-3">
-        {categories.map((cat) => (
+        {[{ slug: "all", label: "Tous" }, ...photoThemes].map((cat) => (
           <button
             key={cat.slug}
             type="button"
@@ -80,34 +78,53 @@ export function PhotoGallery() {
         ))}
       </div>
 
-      <div className="columns-1 gap-4 sm:columns-2 lg:columns-3 [&>*]:mb-4">
-        <AnimatePresence mode="popLayout" initial={false}>
-          {photos.map((photo, i) => (
-            <motion.button
-              layout
-              key={`${filter}-${photo.src}`}
-              type="button"
-              onClick={() => setIndex(i)}
-              initial={{ opacity: 0, y: 24, scale: 0.97 }}
-              animate={{ opacity: 1, y: 0, scale: 1 }}
-              exit={{ opacity: 0, scale: 0.97 }}
-              transition={{
-                duration: 0.45,
-                delay: Math.min(i, 12) * 0.035,
-                ease: [0.22, 1, 0.36, 1],
-              }}
-              className="group block w-full break-inside-avoid overflow-hidden border border-border transition-colors duration-300 hover:border-primary"
-            >
-              <img
-                src={photo.src}
-                alt={`${photo.label} — Neyla Production`}
-                loading="lazy"
-                decoding="async"
-                className="w-full object-cover transition-transform duration-500 ease-out group-hover:scale-105"
-              />
-            </motion.button>
-          ))}
-        </AnimatePresence>
+      <div className="space-y-14">
+        {sections.map(({ theme, photos: list, offset }) => (
+          <section key={theme.slug} aria-labelledby={`theme-${theme.slug}`}>
+            {filter === "all" ? (
+              <h3
+                id={`theme-${theme.slug}`}
+                className="mb-5 font-display text-sm tracking-[0.18em] text-foreground uppercase"
+              >
+                {theme.label}{" "}
+                <span className="text-muted-foreground">({list.length})</span>
+              </h3>
+            ) : (
+              <h3 id={`theme-${theme.slug}`} className="sr-only">
+                {theme.label}
+              </h3>
+            )}
+            <div className="columns-1 gap-4 sm:columns-2 lg:columns-3 [&>*]:mb-4">
+              <AnimatePresence mode="popLayout" initial={false}>
+                {list.map((photo, i) => (
+                  <motion.button
+                    layout
+                    key={`${filter}-${photo.src}`}
+                    type="button"
+                    onClick={() => setIndex(offset + i)}
+                    initial={{ opacity: 0, y: 24, scale: 0.97 }}
+                    animate={{ opacity: 1, y: 0, scale: 1 }}
+                    exit={{ opacity: 0, scale: 0.97 }}
+                    transition={{
+                      duration: 0.45,
+                      delay: Math.min(i, 12) * 0.035,
+                      ease: [0.22, 1, 0.36, 1],
+                    }}
+                    className="group block w-full break-inside-avoid overflow-hidden border border-border transition-colors duration-300 hover:border-primary"
+                  >
+                    <img
+                      src={photo.src}
+                      alt={photo.alt}
+                      loading="lazy"
+                      decoding="async"
+                      className="w-full object-cover transition-transform duration-500 ease-out group-hover:scale-105"
+                    />
+                  </motion.button>
+                ))}
+              </AnimatePresence>
+            </div>
+          </section>
+        ))}
       </div>
 
       {current ? (
@@ -149,7 +166,7 @@ export function PhotoGallery() {
           </button>
           <img
             src={current.src}
-            alt={`${current.label} — Neyla Production`}
+            alt={current.alt}
             onClick={(e) => e.stopPropagation()}
             className="max-h-[85vh] max-w-full object-contain"
           />
