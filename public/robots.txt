@@ -1,4 +1,33 @@
+# Moteurs de recherche et assistants IA bienvenus (Google, Bing, ChatGPT, Perplexity, Claude, Apple/Siri).
 User-agent: *
+Allow: /
+Disallow: /studio
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /studio
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /studio
+
+User-agent: GPTBot
+Allow: /
+Disallow: /studio
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /studio
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /studio
+
+User-agent: Applebot
+Allow: /
+Disallow: /studio
+
+User-agent: Applebot-Extended
 Allow: /
 Disallow: /studio
 

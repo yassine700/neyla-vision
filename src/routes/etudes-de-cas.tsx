@@ -14,6 +14,7 @@ export const Route = createFileRoute("/etudes-de-cas")({
       description:
         "Dreamin Africa, Casa Marathon, Run to Morrow, Karate One Rabat, Gitex Africa, Salon automobile de Tanger : 7 projets racontés, de la demande à la livraison.",
       path: "/etudes-de-cas",
+      image: "https://i.ytimg.com/vi/TJsticcbRI8/hqdefault.jpg",
       breadcrumbs: [{ name: "Études de cas", path: "/etudes-de-cas" }],
     }),
   component: EtudesDeCasPage,
