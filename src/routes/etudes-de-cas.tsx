@@ -9,9 +9,9 @@ import { seo } from "../lib/seo";
 export const Route = createFileRoute("/etudes-de-cas")({
   head: () =>
     seo({
-      title: "Études de cas — Dreamin Africa, FRMK, Gitex Africa | Neyla Production",
+      title: "Études de cas : Dreamin Africa, Casa Marathon, Gitex Africa | Neyla Production",
       description:
-        "Captation d'événement à Casablanca, contenus réseaux sociaux pour la FRMK à Rabat, vidéo du salon Gitex Africa à Marrakech : nos projets racontés, de la demande à la livraison.",
+        "Dreamin Africa, Casa Marathon, Run to Morrow, Karate One Rabat, Gitex Africa, Salon automobile de Tanger : 7 projets racontés, de la demande à la livraison.",
       path: "/etudes-de-cas",
       breadcrumbs: [{ name: "Études de cas", path: "/etudes-de-cas" }],
     }),
@@ -36,7 +36,7 @@ function EtudesDeCasPage() {
         <p>
           Derrière chaque vidéo, il y a une demande, des contraintes de terrain et une équipe
           mobilisée. Voici comment nous avons travaillé sur quelques projets récents, à Casablanca,
-          Rabat et Marrakech.
+          Rabat, Marrakech et Tanger.
         </p>
         <nav aria-label="Études de cas">
           <ul className="flex flex-wrap gap-3">
@@ -46,7 +46,7 @@ function EtudesDeCasPage() {
                   href={`#${cs.id}`}
                   className="inline-block border border-border px-3 py-1.5 text-xs text-foreground transition-colors hover:border-primary hover:text-primary"
                 >
-                  {cs.client.split(" — ")[0]}
+                  {cs.navLabel}
                 </a>
               </li>
             ))}
@@ -89,10 +89,12 @@ function EtudesDeCasPage() {
                   <dt className="text-muted-foreground">Prestations</dt>
                   <dd className="text-foreground">{cs.services.join(", ")}</dd>
                 </div>
-                <div>
-                  <dt className="text-muted-foreground">Livraison</dt>
-                  <dd className="text-foreground">Sous 48 heures</dd>
-                </div>
+                {cs.delivery && (
+                  <div>
+                    <dt className="text-muted-foreground">Livraison</dt>
+                    <dd className="text-foreground">{cs.delivery}</dd>
+                  </div>
+                )}
               </dl>
             </div>
 
