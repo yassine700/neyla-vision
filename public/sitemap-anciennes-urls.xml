@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Sitemap temporaire : anciennes adresses www (site Wix), redirigées en 301.
+     Il aide Google à les réexplorer plus vite. À retirer de Search Console une fois qu'elles ont disparu de Google. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://www.neylaproduction.ma/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://www.neylaproduction.ma/team</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://www.neylaproduction.ma/a-propos</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://www.neylaproduction.ma/contact</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://www.neylaproduction.ma/nos-realisations</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://www.neylaproduction.ma/nos-references</loc><lastmod>2026-12-05</lastmod></url>
+</urlset>
