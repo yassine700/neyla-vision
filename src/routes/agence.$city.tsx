@@ -4,6 +4,7 @@ import { ArrowUpRight, Check, MapPin } from "lucide-react";
 import { PageHeader } from "../components/shared/PageHeader";
 import { Reveal } from "../components/shared/Reveal";
 import { CtaBanner } from "../components/home/CtaBanner";
+import { caseStudies } from "../data/caseStudies";
 import { cityPages, getCityPage } from "../data/cityPages";
 import { faqSchema, seo, SITE_URL } from "../lib/seo";
 
@@ -45,6 +46,7 @@ export const Route = createFileRoute("/agence/$city")({
 
 function CityPageView() {
   const { page } = Route.useLoaderData();
+  const cityCases = caseStudies.filter((cs) => cs.city === page.city);
   const otherCities = cityPages.filter((c) => c.slug !== page.slug);
 
   return (
@@ -103,6 +105,43 @@ function CityPageView() {
           </div>
         </div>
       </section>
+
+      {cityCases.length > 0 ? (
+        <section className="border-t border-border">
+          <div className="mx-auto w-full max-w-7xl px-5 py-16 md:py-20">
+            <h2 className="text-2xl font-bold md:text-3xl">
+              {cityCases.length > 1 ? "Études de cas" : "Étude de cas"} à {page.city}
+            </h2>
+            <div className="mt-10 grid gap-8 md:grid-cols-2">
+              {cityCases.map((cs) => (
+                <Link
+                  key={cs.id}
+                  to="/etudes-de-cas"
+                  hash={cs.id}
+                  className="group block border border-border transition-colors hover:border-primary"
+                >
+                  <img
+                    src={`https://i.ytimg.com/vi/${cs.youtubeId}/hqdefault.jpg`}
+                    alt={`Vidéo ${cs.title} — Neyla Production`}
+                    loading="lazy"
+                    width={480}
+                    height={360}
+                    className="aspect-video w-full object-cover"
+                  />
+                  <div className="p-6">
+                    <p className="label-eyebrow">{cs.services.join(" · ")}</p>
+                    <h3 className="mt-3 text-lg font-bold">{cs.title}</h3>
+                    <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{cs.intro}</p>
+                    <span className="mt-4 inline-flex items-center gap-2 font-display text-xs tracking-[0.18em] text-primary uppercase group-hover:text-foreground">
+                      Lire l'étude de cas <ArrowUpRight className="size-4" />
+                    </span>
+                  </div>
+                </Link>
+              ))}
+            </div>
+          </div>
+        </section>
+      ) : null}
 
       <section className="border-t border-border">
         <div className="mx-auto grid w-full max-w-7xl gap-12 px-5 py-16 md:grid-cols-2 md:py-20">
