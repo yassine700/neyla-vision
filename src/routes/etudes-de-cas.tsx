@@ -3,6 +3,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { PageHeader } from "../components/shared/PageHeader";
 import { CtaBanner } from "../components/home/CtaBanner";
 import { caseStudies } from "../data/caseStudies";
+import { cityPages } from "../data/cityPages";
 import { siteData } from "../data/siteData";
 import { seo } from "../lib/seo";
 
@@ -26,6 +27,11 @@ const otherProjects = siteData.realisations.filter(
     !featuredIds.has(video.youtubeId) &&
     all.findIndex((v) => v.title === video.title) === index,
 );
+
+/** Slug de la page ville correspondante, s'il y en a une. */
+function cityPageSlug(city: string) {
+  return cityPages.find((c) => c.city === city)?.slug;
+}
 
 function EtudesDeCasPage() {
   return (
@@ -83,7 +89,19 @@ function EtudesDeCasPage() {
                 </div>
                 <div>
                   <dt className="text-muted-foreground">Lieu</dt>
-                  <dd className="text-foreground">{cs.city}</dd>
+                  <dd className="text-foreground">
+                    {cityPageSlug(cs.city) ? (
+                      <Link
+                        to="/agence/$city"
+                        params={{ city: cityPageSlug(cs.city)! }}
+                        className="text-primary hover:underline"
+                      >
+                        {cs.city}
+                      </Link>
+                    ) : (
+                      cs.city
+                    )}
+                  </dd>
                 </div>
                 <div>
                   <dt className="text-muted-foreground">Prestations</dt>
