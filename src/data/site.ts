@@ -3,7 +3,7 @@ import { siteData } from "./siteData";
 export const company = {
   name: siteData.company.name,
   tagline: "Agence audiovisuelle, communication digitale et relations presse",
-  address: "144, Rue Mohamed Smiha, Res Jawharat Mohamed Smiha 6ème Étage N° 35, Casablanca",
+  address: "144, Rue Mohamed Smiha, Résidence Jawharat Mohamed Smiha, 6e étage, N° 35, 20090 Casablanca",
   email: siteData.company.email,
   phones: siteData.company.phones,
   geo: { lat: 33.5883, lng: -7.6114 },

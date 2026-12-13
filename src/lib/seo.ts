@@ -126,7 +126,7 @@ export function localBusinessSchema() {
     telephone: company.phones,
     address: {
       "@type": "PostalAddress",
-      streetAddress: "144, Rue Mohamed Smiha, Res Jawharat Mohamed Smiha 6ème Étage N° 35",
+      streetAddress: "144, Rue Mohamed Smiha, Résidence Jawharat Mohamed Smiha, 6e étage, N° 35",
       addressLocality: "Casablanca",
       addressRegion: "Casablanca-Settat",
       postalCode: "20090",

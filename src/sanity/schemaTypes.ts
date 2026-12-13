@@ -179,7 +179,7 @@ export const siteSettings = defineType({
       rows: 3,
       group: "contact",
       initialValue:
-        "144, Rue Mohamed Smiha, Res Jawharat Mohamed Smiha 6ème Étage N° 35, Casablanca",
+        "144, Rue Mohamed Smiha, Résidence Jawharat Mohamed Smiha, 6e étage, N° 35, 20090 Casablanca",
     }),
     defineField({
       name: "whatsappNumber",

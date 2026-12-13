@@ -48,7 +48,7 @@ export interface SiteData {
 export const siteData: SiteData = {
   company: {
     name: "Neyla Production",
-    address: "144, RUE MOHAMED SMIHA, RES JAWHARAT MOHAMED SMIHA 6ème ETAGE N° 35 CASABLANCA",
+    address: "144, Rue Mohamed Smiha, Résidence Jawharat Mohamed Smiha, 6e étage, N° 35, 20090 Casablanca",
     email: "Contact@neylaproduction.ma",
     phones: ["+212 663 66 88 17", "+212 665 35 26 73"],
   },
