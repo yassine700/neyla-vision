@@ -182,3 +182,57 @@
 @utility label-eyebrow {
   @apply font-display text-xs uppercase tracking-[0.3em] text-primary;
 }
+
+/* Icônes néon des cartes de services */
+.neon-tube-red {
+  --neon-glow: oklch(0.58 0.23 27.5);
+  --neon-glass: oklch(0.66 0.23 26);
+  --neon-core: oklch(0.92 0.04 20);
+}
+
+.neon-tube-white {
+  --neon-glow: oklch(0.76 0.035 245);
+  --neon-glass: oklch(0.955 0.015 245);
+  --neon-core: oklch(1 0 0);
+}
+
+.neon-glow {
+  stroke: var(--neon-glow);
+  stroke-width: 9;
+  opacity: 0.55;
+  filter: blur(5px);
+  transition: opacity 0.3s;
+}
+
+.group:hover .neon-glow {
+  opacity: 0.9;
+}
+
+.neon-glass {
+  stroke: var(--neon-glass);
+  stroke-width: 3.6;
+}
+
+.neon-core {
+  stroke: var(--neon-core);
+  stroke-width: 1.3;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .neon-flicker {
+    animation: neon-flicker 5s linear infinite;
+  }
+}
+
+@keyframes neon-flicker {
+  0%,
+  90%,
+  94%,
+  100% {
+    opacity: 1;
+  }
+  92%,
+  96% {
+    opacity: 0.35;
+  }
+}
