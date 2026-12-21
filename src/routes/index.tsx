@@ -10,6 +10,7 @@ import { SectionHeading } from "../components/shared/SectionHeading";
 import { ServiceCard } from "../components/shared/ServiceCard";
 import { PortfolioTabs } from "../components/shared/PortfolioTabs";
 import { ClientsMarquee } from "../components/shared/ClientsMarquee";
+import { ClientsShowcase } from "../components/shared/ClientsShowcase";
 import { ContactForm } from "../components/shared/ContactForm";
 import { useServicesContent, useSiteSettings } from "../lib/sanityContent";
 import { seo } from "../lib/seo";
@@ -43,7 +44,7 @@ function HomePage() {
             />
             <Link
               to="/nos-realisations"
-              className="inline-flex items-center gap-2 font-display text-xs tracking-[0.2em] text-primary uppercase"
+              className="inline-flex items-center gap-2 font-display text-sm font-semibold text-primary"
             >
               Voir plus <ArrowRight className="size-4" />
             </Link>
@@ -54,7 +55,7 @@ function HomePage() {
           <div className="mt-12 flex justify-center">
             <Link
               to="/nos-realisations"
-              className="inline-flex items-center gap-2 border border-border px-7 py-4 font-display text-xs tracking-[0.2em] uppercase transition-colors hover:border-primary hover:text-primary"
+              className="btn-ghost px-7 py-4 hover:border-primary hover:text-primary"
             >
               Voir plus <ArrowRight className="size-4" />
             </Link>
@@ -63,8 +64,11 @@ function HomePage() {
       </section>
 
       <section className="border-t border-border pt-20 md:pt-28">
-        <div className="mx-auto w-full max-w-7xl px-5 pb-10">
-          <SectionHeading title="Ils nous font confiance" align="center" />
+        <div className="mx-auto w-full max-w-7xl px-5 pb-14">
+          <SectionHeading eyebrow="Clients & partenaires" title="Ils nous font confiance" />
+          <div className="mt-12">
+            <ClientsShowcase />
+          </div>
         </div>
         <ClientsMarquee />
       </section>

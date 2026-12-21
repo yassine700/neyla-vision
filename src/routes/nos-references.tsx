@@ -30,7 +30,7 @@ function ReferencesPage() {
       <ClientsMarquee />
 
       <section className="mx-auto w-full max-w-3xl space-y-5 px-5 py-16 text-sm leading-relaxed text-muted-foreground md:text-base">
-        <h2 className="text-2xl font-bold text-foreground md:text-3xl">
+        <h2 className="text-4xl font-bold text-foreground md:text-5xl">
           Entreprises, institutions et organisateurs d'événements
         </h2>
         <p>

@@ -35,7 +35,7 @@ function AboutPage() {
       <section className="mx-auto w-full max-w-7xl px-5 py-16 md:py-24">
         <div className="grid gap-12 lg:grid-cols-2">
           <Reveal>
-            <h2 className="text-3xl font-bold md:text-4xl">Notre vision</h2>
+            <h2 className="text-4xl font-bold md:text-6xl">Notre vision</h2>
             <p className="mt-6 text-muted-foreground">
               Chez Neyla Production, chaque image sert un message. Nous concevons des films
               institutionnels, des couvertures d'événements et des campagnes digitales qui

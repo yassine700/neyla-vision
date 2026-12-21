@@ -76,7 +76,7 @@ function BlogPostPage() {
           {post.body.map((block, i) => {
             if (block.type === "h2") {
               return (
-                <h2 key={i} className="pt-6 text-2xl font-bold text-foreground">
+                <h2 key={i} className="pt-6 text-4xl font-bold text-foreground">
                   {block.text}
                 </h2>
               );

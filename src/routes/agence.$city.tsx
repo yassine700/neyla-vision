@@ -72,11 +72,11 @@ function CityPageView() {
       </nav>
 
       <section className="mx-auto w-full max-w-7xl px-5 py-16 md:py-20">
-        <h2 className="text-2xl font-bold md:text-3xl">Nos services à {page.city}</h2>
+        <h2 className="text-4xl font-bold md:text-5xl">Nos services à {page.city}</h2>
         <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {page.services.map((service, i) => (
             <Reveal key={service.label} delay={i * 0.05} className="border border-border bg-card p-8">
-              <h3 className="text-lg font-bold">
+              <h3 className="text-2xl font-bold">
                 {service.label} à {page.city}
               </h3>
               <p className="mt-3 text-sm text-muted-foreground">{service.text}</p>
@@ -94,11 +94,11 @@ function CityPageView() {
 
       <section className="border-t border-border">
         <div className="mx-auto w-full max-w-7xl px-5 py-16 md:py-20">
-          <h2 className="text-2xl font-bold md:text-3xl">Pour qui nous travaillons à {page.city}</h2>
+          <h2 className="text-4xl font-bold md:text-5xl">Pour qui nous travaillons à {page.city}</h2>
           <div className="mt-10 grid gap-6 md:grid-cols-3">
             {page.sectors.map((sector) => (
               <div key={sector.title}>
-                <h3 className="text-lg font-bold">{sector.title}</h3>
+                <h3 className="text-2xl font-bold">{sector.title}</h3>
                 <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{sector.text}</p>
               </div>
             ))}
@@ -109,7 +109,7 @@ function CityPageView() {
       {cityCases.length > 0 ? (
         <section className="border-t border-border">
           <div className="mx-auto w-full max-w-7xl px-5 py-16 md:py-20">
-            <h2 className="text-2xl font-bold md:text-3xl">
+            <h2 className="text-4xl font-bold md:text-5xl">
               {cityCases.length > 1 ? "Études de cas" : "Étude de cas"} à {page.city}
             </h2>
             <div className="mt-10 grid gap-8 md:grid-cols-2">
@@ -130,7 +130,7 @@ function CityPageView() {
                   />
                   <div className="p-6">
                     <p className="label-eyebrow">{cs.services.join(" · ")}</p>
-                    <h3 className="mt-3 text-lg font-bold">{cs.title}</h3>
+                    <h3 className="mt-3 text-2xl font-bold">{cs.title}</h3>
                     <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{cs.intro}</p>
                     <span className="mt-4 inline-flex items-center gap-2 font-display text-xs tracking-[0.18em] text-primary uppercase group-hover:text-foreground">
                       Lire l'étude de cas <ArrowUpRight className="size-4" />
@@ -146,7 +146,7 @@ function CityPageView() {
       <section className="border-t border-border">
         <div className="mx-auto grid w-full max-w-7xl gap-12 px-5 py-16 md:grid-cols-2 md:py-20">
           <div>
-            <h2 className="text-2xl font-bold md:text-3xl">
+            <h2 className="text-4xl font-bold md:text-5xl">
               {page.projects.length > 0 ? `Nos projets à ${page.city}` : `Intervenir à ${page.city}`}
             </h2>
             {page.projects.length > 0 ? (
@@ -189,7 +189,7 @@ function CityPageView() {
 
       <section className="border-t border-border">
         <div className="mx-auto w-full max-w-3xl px-5 py-16 md:py-20">
-          <h2 className="text-2xl font-bold md:text-3xl">Questions fréquentes</h2>
+          <h2 className="text-4xl font-bold md:text-5xl">Questions fréquentes</h2>
           <div className="mt-8 divide-y divide-border border-y border-border">
             {page.faqs.map((faq) => (
               <details key={faq.question} className="py-5">

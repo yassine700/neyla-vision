@@ -81,7 +81,7 @@ function ErrorComponent({ error, reset }: { error: Error; reset: () => void }) {
 // pour que Google Analytics le marque « internal » (?interne=0 pour annuler).
 const GA_MEASUREMENT_ID = "G-D0DM9QCB3T";
 const GOOGLE_FONTS_URL =
-  "https://fonts.googleapis.com/css2?family=Urbanist:wght@400;600;700;800&family=Inter:wght@300;400;500;600&display=swap";
+  "https://fonts.googleapis.com/css2?family=Archivo:wght@300..900&family=Bebas+Neue&display=swap";
 
 export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()({
   head: () => ({
@@ -95,7 +95,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           "Agence de production audiovisuelle à Casablanca : captation vidéo, shooting corporate, marketing digital et motion design.",
       },
       { name: "author", content: "Neyla Production" },
-      { name: "theme-color", content: "#030305" },
+      { name: "theme-color", content: "#07080a" },
       { name: "mobile-web-app-capable", content: "yes" },
       { name: "apple-mobile-web-app-capable", content: "yes" },
       { name: "apple-mobile-web-app-title", content: "Neyla" },
@@ -147,7 +147,7 @@ function RootShell({ children }: { children: ReactNode }) {
       <head>
         <HeadContent />
       </head>
-      <body>
+      <body className="cine-bg">
         {children}
         <Scripts />
       </body>

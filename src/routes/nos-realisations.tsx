@@ -32,7 +32,7 @@ function PortfolioPage() {
 
       <section className="border-t border-border">
         <div className="mx-auto w-full max-w-3xl space-y-5 px-5 py-16 text-sm leading-relaxed text-muted-foreground md:text-base">
-          <h2 className="text-2xl font-bold text-foreground md:text-3xl">
+          <h2 className="text-4xl font-bold text-foreground md:text-5xl">
             Des productions vidéo et photo pour les marques et les événements au Maroc
           </h2>
           <p>

@@ -19,12 +19,14 @@ export function Navbar() {
   return (
     <header
       className={`fixed inset-x-0 top-0 z-50 transition-colors duration-300 ${
-        scrolled ? "border-b border-border bg-background/85 backdrop-blur-xl" : "bg-transparent"
+        scrolled
+          ? "border-b border-border bg-background/85 backdrop-blur-xl"
+          : "border-b border-white/10 bg-gradient-to-b from-background/80 to-transparent"
       }`}
     >
       <nav
         className={`mx-auto flex w-full max-w-7xl items-center justify-between gap-6 px-5 transition-all duration-300 ${
-          scrolled ? "py-2" : "py-4"
+          scrolled ? "py-1" : "py-3"
         }`}
       >
         <Link to="/" className="flex items-center" onClick={() => setOpen(false)}>
@@ -34,7 +36,8 @@ export function Navbar() {
             width={512}
             height={512}
             className={`w-auto origin-left transition-all duration-300 ${
-              scrolled ? "h-16 md:h-24" : "h-24 md:h-32"
+              // Le fichier du logo a beaucoup de marge transparente : on la « rentre » avec des marges négatives.
+              scrolled ? "-my-5 h-20 md:-my-6 md:h-24" : "-my-6 h-24 md:-my-8 md:h-28"
             }`}
           />
         </Link>
@@ -47,7 +50,7 @@ export function Navbar() {
                 activeOptions={{ exact: link.to === "/" }}
                 activeProps={{ className: "text-foreground border-primary" }}
                 inactiveProps={{ className: "text-muted-foreground border-transparent" }}
-                className="border-b-2 pb-1 font-display text-[11px] tracking-[0.1em] whitespace-nowrap uppercase transition-colors hover:text-foreground"
+                className="border-b-2 pb-1 font-display text-[11px] font-medium tracking-[0.1em] whitespace-nowrap uppercase transition-colors hover:text-foreground"
               >
                 {link.label}
               </Link>
@@ -58,15 +61,15 @@ export function Navbar() {
         <div className="flex items-center gap-3">
           <Link
             to="/contact"
-            className="hidden bg-primary px-5 py-3 font-display text-[11px] tracking-[0.12em] whitespace-nowrap text-primary-foreground uppercase transition-all duration-300 hover:-translate-y-0.5 hover:bg-primary/85 hover:shadow-[0_8px_24px_-8px_var(--primary)] sm:inline-block lg:hidden xl:inline-block"
+            className="btn-ghost hidden px-5 py-2.5 text-[13px] hover:border-primary sm:inline-flex lg:hidden xl:inline-flex"
           >
-            Demandez un devis
+            <span className="rec-dot" /> Demandez un devis
           </Link>
           <button
             type="button"
             aria-label={open ? "Fermer le menu" : "Ouvrir le menu"}
             onClick={() => setOpen((v) => !v)}
-            className="grid size-10 place-items-center border border-border lg:hidden"
+            className="grid size-10 place-items-center rounded-full border border-border lg:hidden"
           >
             {open ? <X className="size-5" /> : <Menu className="size-5" />}
           </button>
