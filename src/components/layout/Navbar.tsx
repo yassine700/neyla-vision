@@ -39,7 +39,7 @@ export function Navbar() {
           />
         </Link>
 
-        <ul className="hidden items-center gap-4 xl:flex 2xl:gap-6">
+        <ul className="hidden items-center gap-4 lg:flex 2xl:gap-6">
           {navLinks.map((link) => (
             <li key={link.to}>
               <Link
@@ -58,7 +58,7 @@ export function Navbar() {
         <div className="flex items-center gap-3">
           <Link
             to="/contact"
-            className="hidden bg-primary px-5 py-3 font-display text-[11px] tracking-[0.12em] whitespace-nowrap text-primary-foreground uppercase transition-all duration-300 hover:-translate-y-0.5 hover:bg-primary/85 hover:shadow-[0_8px_24px_-8px_var(--primary)] sm:inline-block"
+            className="hidden bg-primary px-5 py-3 font-display text-[11px] tracking-[0.12em] whitespace-nowrap text-primary-foreground uppercase transition-all duration-300 hover:-translate-y-0.5 hover:bg-primary/85 hover:shadow-[0_8px_24px_-8px_var(--primary)] sm:inline-block lg:hidden xl:inline-block"
           >
             Demandez un devis
           </Link>
@@ -66,7 +66,7 @@ export function Navbar() {
             type="button"
             aria-label={open ? "Fermer le menu" : "Ouvrir le menu"}
             onClick={() => setOpen((v) => !v)}
-            className="grid size-10 place-items-center border border-border xl:hidden"
+            className="grid size-10 place-items-center border border-border lg:hidden"
           >
             {open ? <X className="size-5" /> : <Menu className="size-5" />}
           </button>
@@ -74,7 +74,7 @@ export function Navbar() {
       </nav>
 
       {open ? (
-        <div className="border-t border-border bg-background xl:hidden">
+        <div className="border-t border-border bg-background lg:hidden">
           <ul className="mx-auto flex w-full max-w-7xl flex-col px-5 py-4">
             {navLinks.map((link) => (
               <li key={link.to}>
