@@ -10,11 +10,11 @@ export function PortfolioTabs({ videoLimit }: { videoLimit?: number }) {
 
   return (
     <div>
-      <div className="mb-10 inline-flex border border-border">
+      <div className="mb-10 inline-flex rounded-full border border-border p-1">
         <button
           type="button"
           onClick={() => setTab("videos")}
-          className={`inline-flex items-center gap-2 px-4 py-3 font-display sm:px-6 text-xs tracking-[0.18em] uppercase transition-colors ${
+          className={`inline-flex items-center gap-2 rounded-full px-4 py-2.5 font-display text-xs font-semibold tracking-[0.14em] uppercase transition-colors sm:px-6 ${
             tab === "videos" ? "bg-primary text-primary-foreground" : "text-muted-foreground"
           }`}
         >
@@ -23,7 +23,7 @@ export function PortfolioTabs({ videoLimit }: { videoLimit?: number }) {
         <button
           type="button"
           onClick={() => setTab("reels")}
-          className={`inline-flex items-center gap-2 px-4 py-3 font-display sm:px-6 text-xs tracking-[0.18em] uppercase transition-colors ${
+          className={`inline-flex items-center gap-2 rounded-full px-4 py-2.5 font-display text-xs font-semibold tracking-[0.14em] uppercase transition-colors sm:px-6 ${
             tab === "reels" ? "bg-primary text-primary-foreground" : "text-muted-foreground"
           }`}
         >
@@ -32,7 +32,7 @@ export function PortfolioTabs({ videoLimit }: { videoLimit?: number }) {
         <button
           type="button"
           onClick={() => setTab("photos")}
-          className={`inline-flex items-center gap-2 px-4 py-3 font-display sm:px-6 text-xs tracking-[0.18em] uppercase transition-colors ${
+          className={`inline-flex items-center gap-2 rounded-full px-4 py-2.5 font-display text-xs font-semibold tracking-[0.14em] uppercase transition-colors sm:px-6 ${
             tab === "photos" ? "bg-primary text-primary-foreground" : "text-muted-foreground"
           }`}
         >

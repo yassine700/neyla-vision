@@ -59,6 +59,7 @@
   --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
   --color-sidebar-border: var(--sidebar-border);
   --color-sidebar-ring: var(--sidebar-ring);
+  --font-heading: var(--font-heading);
   --font-display: var(--font-display);
   --font-sans: var(--font-sans);
   --animate-marquee: marquee 40s linear infinite;
@@ -75,25 +76,25 @@
 
 :root {
   --radius: 0.25rem;
-  --background: oklch(0.145 0 0);
+  --background: oklch(0.134 0.005 262.3);
   --foreground: oklch(1 0 0);
-  --card: oklch(0.185 0 0);
+  --card: oklch(0.182 0.011 268.1);
   --card-foreground: oklch(1 0 0);
-  --popover: oklch(0.165 0 0);
+  --popover: oklch(0.182 0.011 268.1);
   --popover-foreground: oklch(1 0 0);
-  --primary: oklch(0.567 0.238 27.5);
+  --primary: oklch(0.555 0.216 23.1);
   --primary-foreground: oklch(1 0 0);
-  --secondary: oklch(0.23 0 0);
+  --secondary: oklch(0.217 0.013 264.3);
   --secondary-foreground: oklch(1 0 0);
-  --muted: oklch(0.23 0 0);
-  --muted-foreground: oklch(0.68 0 0);
-  --accent: oklch(0.567 0.238 27.5);
+  --muted: oklch(0.217 0.013 264.3);
+  --muted-foreground: oklch(0.743 0.014 262.4);
+  --accent: oklch(0.555 0.216 23.1);
   --accent-foreground: oklch(1 0 0);
   --destructive: oklch(0.577 0.245 27.325);
   --destructive-foreground: oklch(1 0 0);
-  --border: oklch(1 0 0 / 12%);
+  --border: oklch(0.284 0.016 264.3);
   --input: oklch(1 0 0 / 16%);
-  --ring: oklch(0.567 0.238 27.5);
+  --ring: oklch(0.555 0.216 23.1);
   --chart-1: oklch(0.567 0.238 27.5);
   --chart-2: oklch(0.6 0.118 184.704);
   --chart-3: oklch(0.398 0.07 227.392);
@@ -107,8 +108,10 @@
   --sidebar-accent-foreground: oklch(1 0 0);
   --sidebar-border: oklch(1 0 0 / 12%);
   --sidebar-ring: oklch(0.567 0.238 27.5);
-  --font-display: "Urbanist", ui-sans-serif, system-ui, sans-serif;
-  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-heading: "Bebas Neue", Impact, "Arial Narrow", sans-serif;
+  --font-display: "Archivo", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Archivo", ui-sans-serif, system-ui, sans-serif;
+  --dim: oklch(0.544 0.015 262.3);
 }
 
 .dark {
@@ -171,7 +174,12 @@
   h2,
   h3,
   h4 {
-    @apply font-display uppercase tracking-tight;
+    font-family: var(--font-heading);
+    font-weight: 400;
+    font-synthesis: none;
+    letter-spacing: 0.01em;
+    line-height: 0.95;
+    text-transform: uppercase;
   }
   ::selection {
     background: var(--primary);
@@ -180,7 +188,90 @@
 }
 
 @utility label-eyebrow {
-  @apply font-display text-xs uppercase tracking-[0.3em] text-primary;
+  @apply inline-flex items-center gap-2 font-display text-xs font-semibold uppercase tracking-[0.28em] text-primary;
+}
+
+/* ---------- Habillage « caméra » (viseur, REC, timecode) ---------- */
+
+/* Texte en contour (2e ligne des grands titres) */
+@utility text-outline {
+  color: transparent;
+  -webkit-text-stroke: 1.5px var(--color-foreground);
+  paint-order: stroke fill;
+}
+
+/* Fond : légère lueur rouge + motif discret d'icônes de tournage */
+.cine-bg {
+  background-color: var(--background);
+  background-image:
+    radial-gradient(70% 50% at 85% 0%, color-mix(in oklch, var(--primary) 12%, transparent), transparent 70%),
+    url("/cine-pattern.svg");
+  background-size: auto, 360px 360px;
+}
+
+/* Coins de viseur : quatre équerres posées sur l'élément parent (position relative) */
+.viewfinder {
+  position: absolute;
+  inset: var(--vf-inset, 14px);
+  pointer-events: none;
+  --vf-size: 22px;
+  --vf-color: color-mix(in oklch, white 65%, transparent);
+  background:
+    linear-gradient(var(--vf-color), var(--vf-color)) top left / var(--vf-size) 1.5px,
+    linear-gradient(var(--vf-color), var(--vf-color)) top left / 1.5px var(--vf-size),
+    linear-gradient(var(--vf-color), var(--vf-color)) top right / var(--vf-size) 1.5px,
+    linear-gradient(var(--vf-color), var(--vf-color)) top right / 1.5px var(--vf-size),
+    linear-gradient(var(--vf-color), var(--vf-color)) bottom left / var(--vf-size) 1.5px,
+    linear-gradient(var(--vf-color), var(--vf-color)) bottom left / 1.5px var(--vf-size),
+    linear-gradient(var(--vf-color), var(--vf-color)) bottom right / var(--vf-size) 1.5px,
+    linear-gradient(var(--vf-color), var(--vf-color)) bottom right / 1.5px var(--vf-size);
+  background-repeat: no-repeat;
+}
+
+.viewfinder-red {
+  --vf-color: var(--primary);
+}
+
+/* Petit voyant d'enregistrement */
+.rec-dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  background: var(--primary);
+  box-shadow: 0 0 10px var(--primary);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .rec-dot {
+    animation: rec-blink 1.4s steps(1, end) infinite;
+  }
+}
+
+@keyframes rec-blink {
+  50% {
+    opacity: 0.2;
+  }
+}
+
+/* Texte technique façon moniteur (timecode, format) */
+@utility cine-meta {
+  @apply font-display text-[10px] font-medium uppercase tracking-[0.18em];
+  color: var(--dim);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Boutons pilule */
+@utility btn-pill {
+  @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3.5 font-display text-sm font-semibold whitespace-nowrap transition-all duration-300;
+}
+
+@utility btn-red {
+  @apply btn-pill bg-primary text-primary-foreground hover:-translate-y-0.5 hover:bg-primary/85 hover:shadow-[0_10px_30px_-10px_var(--primary)];
+}
+
+@utility btn-ghost {
+  @apply btn-pill border border-border text-foreground hover:border-foreground/60;
 }
 
 /* Icônes néon des cartes de services */
@@ -223,4 +314,8 @@
   96% {
     opacity: 0.35;
   }
+}
+
+.rec-dot.is-static {
+  animation: none;
 }

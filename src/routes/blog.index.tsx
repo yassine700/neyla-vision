@@ -47,7 +47,7 @@ function BlogIndexPage() {
               <p className="text-xs text-muted-foreground">
                 {formatDate(post.datePublished)} · {post.readingMinutes} min de lecture
               </p>
-              <h2 className="mt-4 text-xl font-bold">
+              <h2 className="mt-4 text-3xl font-bold">
                 <Link to="/blog/$slug" params={{ slug: post.slug }} className="hover:text-primary">
                   {post.title}
                 </Link>

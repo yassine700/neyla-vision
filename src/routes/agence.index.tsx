@@ -31,7 +31,7 @@ function ZonesPage() {
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           <article className="flex flex-col border border-border bg-card p-8">
             <p className="label-eyebrow">Siège</p>
-            <h2 className="mt-3 text-xl font-bold">Casablanca</h2>
+            <h2 className="mt-3 text-3xl font-bold">Casablanca</h2>
             <p className="mt-3 flex-1 text-sm text-muted-foreground">
               Nos bureaux et notre équipe sont à Casablanca : production vidéo, captation, photo,
               communication digitale et relations presse.
@@ -46,7 +46,7 @@ function ZonesPage() {
           {cityPages.map((page) => (
             <article key={page.slug} className="flex flex-col border border-border bg-card p-8">
               <p className="label-eyebrow">Déplacement</p>
-              <h2 className="mt-3 text-xl font-bold">{page.city}</h2>
+              <h2 className="mt-3 text-3xl font-bold">{page.city}</h2>
               <p className="mt-3 flex-1 text-sm text-muted-foreground">{page.metaDescription}</p>
               <Link
                 to="/agence/$city"

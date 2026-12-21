@@ -51,7 +51,7 @@ function ServicesPage() {
             {processSteps.map((step, i) => (
               <Reveal key={step.step} delay={i * 0.06} className="bg-background p-8">
                 <p className="font-display text-4xl font-bold text-primary">{step.step}</p>
-                <h3 className="mt-4 text-lg font-bold">{step.title}</h3>
+                <h3 className="mt-4 text-2xl font-bold">{step.title}</h3>
                 <p className="mt-2 text-sm text-muted-foreground">{step.text}</p>
               </Reveal>
             ))}

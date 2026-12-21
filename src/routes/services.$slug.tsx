@@ -71,7 +71,7 @@ function ServiceLandingPage() {
         <div className="grid gap-6 md:grid-cols-3">
           {page.sections.map((section, i) => (
             <Reveal key={section.title} delay={i * 0.06} className="border border-border bg-card p-8">
-              <h2 className="text-xl font-bold">{section.title}</h2>
+              <h2 className="text-3xl font-bold">{section.title}</h2>
               <p className="mt-4 text-sm leading-relaxed text-muted-foreground">{section.text}</p>
             </Reveal>
           ))}
@@ -81,7 +81,7 @@ function ServiceLandingPage() {
       <section className="border-t border-border">
         <div className="mx-auto grid w-full max-w-7xl gap-12 px-5 py-16 md:grid-cols-2 md:py-20">
           <div>
-            <h2 className="text-2xl font-bold md:text-3xl">Ce que nous prenons en charge</h2>
+            <h2 className="text-4xl font-bold md:text-5xl">Ce que nous prenons en charge</h2>
             <ul className="mt-8 space-y-3">
               {page.deliverables.map((item) => (
                 <li key={item} className="flex gap-3 text-sm text-muted-foreground">
@@ -92,7 +92,7 @@ function ServiceLandingPage() {
             </ul>
           </div>
           <div>
-            <h2 className="text-2xl font-bold md:text-3xl">Pour quels projets ?</h2>
+            <h2 className="text-4xl font-bold md:text-5xl">Pour quels projets ?</h2>
             <ul className="mt-8 flex flex-wrap gap-3">
               {page.useCases.map((item) => (
                 <li key={item} className="border border-border px-4 py-2 text-sm text-muted-foreground">
@@ -121,7 +121,7 @@ function ServiceLandingPage() {
             {processSteps.map((step) => (
               <div key={step.step} className="bg-background p-8">
                 <p className="font-display text-4xl font-bold text-primary">{step.step}</p>
-                <h3 className="mt-4 text-lg font-bold">{step.title}</h3>
+                <h3 className="mt-4 text-2xl font-bold">{step.title}</h3>
                 <p className="mt-2 text-sm text-muted-foreground">{step.text}</p>
               </div>
             ))}
@@ -131,7 +131,7 @@ function ServiceLandingPage() {
 
       <section className="border-t border-border">
         <div className="mx-auto w-full max-w-3xl px-5 py-16 md:py-20">
-          <h2 className="text-2xl font-bold md:text-3xl">Questions fréquentes</h2>
+          <h2 className="text-4xl font-bold md:text-5xl">Questions fréquentes</h2>
           <div className="mt-8 divide-y divide-border border-y border-border">
             {page.faqs.map((faq) => (
               <details key={faq.question} className="group py-5">

@@ -14,7 +14,7 @@ function prettify(title: string) {
 // Vidéo Instagram : le lecteur d'Instagram s'affiche dans la carte (en-tête rogné).
 function InstagramVideoCard({ id, title }: { id: string; title: string }) {
   return (
-    <div className="group overflow-hidden border border-border bg-card text-left transition-colors duration-300 hover:border-primary">
+    <div className="group overflow-hidden rounded-md border border-border bg-card text-left transition-colors duration-300 hover:border-primary">
       <div className="relative aspect-video overflow-hidden bg-black">
         <iframe
           title={title}
@@ -27,7 +27,7 @@ function InstagramVideoCard({ id, title }: { id: string; title: string }) {
         />
       </div>
       <div className="p-5">
-        <p className="font-display text-sm tracking-[0.12em] uppercase">{title}</p>
+        <p className="font-display text-base leading-snug font-semibold">{title}</p>
       </div>
     </div>
   );
@@ -76,7 +76,7 @@ export function VideoGrid({ limit }: { limit?: number }) {
             viewport={{ once: true, margin: "-60px" }}
             transition={{ duration: 0.5, delay: Math.min(i, 5) * 0.05 }}
             whileHover={{ y: -6 }}
-            className="group overflow-hidden border border-border bg-card text-left transition-colors duration-300 hover:border-primary hover:shadow-[0_24px_48px_-28px_var(--primary)]"
+            className="group overflow-hidden rounded-md border border-border bg-card text-left transition-colors duration-300 hover:border-primary hover:shadow-[0_24px_48px_-28px_var(--primary)]"
           >
             <div className="relative aspect-video overflow-hidden bg-secondary">
               <img
@@ -86,16 +86,27 @@ export function VideoGrid({ limit }: { limit?: number }) {
                 decoding="async"
                 className="size-full object-cover transition-transform duration-500 ease-out group-hover:scale-110"
               />
-              <span className="absolute inset-0 grid place-items-center bg-black/25 transition-colors duration-300 group-hover:bg-black/10">
-                <span className="grid size-14 place-items-center rounded-full bg-primary text-primary-foreground transition-transform duration-300 group-hover:scale-110">
+              <span className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-black/30 transition-colors duration-300" />
+              <span aria-hidden className="viewfinder [--vf-inset:10px] [--vf-size:16px]" />
+              <span aria-hidden className="absolute top-4 left-5 flex items-center gap-1.5 font-display text-[10px] font-semibold tracking-[0.18em]">
+                <span className="rec-dot is-static size-1.5" /> REC
+              </span>
+              <span aria-hidden className="cine-meta absolute top-4 right-5 text-white/70">
+                Clip {String(i + 1).padStart(2, "0")} · 4K · 25 FPS
+              </span>
+              <span className="absolute inset-0 grid place-items-center">
+                <span className="grid size-14 scale-90 place-items-center rounded-full bg-primary text-primary-foreground opacity-0 transition-all duration-300 group-hover:scale-100 group-hover:opacity-100">
                   <Play className="size-5 fill-current" />
                 </span>
               </span>
             </div>
-            <div className="p-5">
-              <p className="font-display text-sm tracking-[0.12em] uppercase">
+            <div className="flex items-start justify-between gap-4 p-5">
+              <p className="font-display text-base leading-snug font-semibold">
                 {prettify(video.title)}
               </p>
+              <span className="mt-0.5 inline-flex shrink-0 items-center gap-1 font-display text-xs font-semibold text-primary">
+                Lire <Play className="size-3 fill-current" />
+              </span>
             </div>
           </motion.button>
         ))}

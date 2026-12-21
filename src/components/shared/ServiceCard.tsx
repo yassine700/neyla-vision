@@ -18,7 +18,7 @@ export function ServiceCard({ service, index = 0 }: { service: Service; index?: 
       className="group relative flex flex-col border border-border bg-card p-10 transition-colors duration-300 hover:border-primary hover:shadow-[0_20px_40px_-24px_var(--primary)]"
     >
       <NeonServiceIcon icon={service.icon} />
-      <h3 className="mt-8 text-xl font-bold">{service.title}</h3>
+      <h3 className="mt-8 text-3xl font-bold">{service.title}</h3>
       <p className="mt-3 text-sm text-muted-foreground">{service.description}</p>
       <ul className="mt-5 space-y-2">
         {service.points.map((point) => (

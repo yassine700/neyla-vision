@@ -68,7 +68,7 @@ function EtudesDeCasPage() {
               {cs.city}
               {cs.year ? ` · ${cs.year}` : ""}
             </p>
-            <h2 className="mt-3 text-2xl font-bold text-foreground md:text-3xl">{cs.title}</h2>
+            <h2 className="mt-3 text-4xl font-bold text-foreground md:text-5xl">{cs.title}</h2>
 
             <div className="mt-8 grid gap-10 lg:grid-cols-5">
               <div className="lg:col-span-3">
@@ -153,7 +153,7 @@ function EtudesDeCasPage() {
       </div>
 
       <section className="mx-auto w-full max-w-7xl px-5 pb-16">
-        <h2 className="text-2xl font-bold text-foreground md:text-3xl">Autres projets en vidéo</h2>
+        <h2 className="text-4xl font-bold text-foreground md:text-5xl">Autres projets en vidéo</h2>
         <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {otherProjects.map((project) => (
             <a
