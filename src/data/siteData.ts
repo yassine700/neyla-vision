@@ -69,7 +69,7 @@ export const siteData: SiteData = {
     { name: "Hundai", logo: "/assets/nos-references/couleur/hyundai-anthracite.webp" },
     { name: "Université Mohammed VI", logo: "/assets/nos-references/couleur/um6ss-anthracite.webp" },
     { name: "Dreamin", logo: "/assets/nos-references/couleur/dreamin-anthracite.webp" },
-    { name: "GITEX AFRICA", logo: "/assets/nos-references/couleur/gitex-africa-anthracite.webp" },
+    { name: "GITEX AFRICA", logo: "/assets/nos-references/couleur/gitex-africa-contour.webp" },
     { name: "DISAGRI", logo: "/assets/nos-references/couleur/disagri.webp" },
     { name: "GARDENIA", logo: "/assets/nos-references/couleur/gardenia-anthracite.webp" },
     { name: "AFRICAMED", logo: "/assets/nos-references/couleur/africamed-noir-anthracite.webp" },
