@@ -46,14 +46,14 @@ export function ClientsShowcase({ max = 9 }: { max?: number }) {
         {shown.map((logo) => (
           <div
             key={logo.name}
-            className="group grid min-h-28 place-items-center border-r border-b border-border p-6 transition-colors hover:bg-card"
+            className={`group grid min-h-28 place-items-center border-r border-b border-border p-6 ${logo.onDark ? "bg-background" : "bg-white"}`}
           >
             <img
               src={logo.logo}
               alt={logo.name}
               loading="lazy"
               decoding="async"
-              className="h-12 w-auto max-w-[150px] object-contain opacity-70 grayscale transition-all duration-300 group-hover:opacity-100 group-hover:grayscale-0"
+              className="h-14 w-auto max-w-[150px] object-contain transition-transform duration-300 group-hover:scale-105"
             />
           </div>
         ))}
