@@ -7,7 +7,7 @@ export interface TeamMember {
 export interface ClientReference {
   name: string;
   logo: string;
-  /** Logo aux lettres blanches : à poser sur une vignette sombre au lieu de la vignette blanche. */
+  /** Logo aux lettres blanches : à poser sur une vignette sombre au lieu de la vignette grise. */
   onDark?: boolean;
 }
 
@@ -59,17 +59,17 @@ export const siteData: SiteData = {
     vimeoId: "1221114282",
   },
   references: [
-    { name: "Hyper U", logo: "/assets/nos-references/couleur/hyper-u.webp" },
+    { name: "Hyper U", logo: "/assets/nos-references/couleur/hyper-u-transparent.webp" },
     { name: "Richbond", logo: "/assets/nos-references/couleur/richbond.webp" },
     { name: "Simmons", logo: "/assets/nos-references/couleur/simmons.webp" },
     { name: "Lafarge", logo: "/assets/nos-references/couleur/lafarge.webp" },
     { name: "Expert du Sommeil", logo: "/assets/nos-references/couleur/expert-du-sommeil.webp" },
     { name: "Real Madrid", logo: "/assets/nos-references/couleur/real-madrid-dore.webp" },
-    { name: "FRMK Karaté", logo: "/assets/nos-references/couleur/frmk.webp" },
+    { name: "FRMK Karaté", logo: "/assets/nos-references/couleur/frmk-transparent.webp" },
     { name: "Hundai", logo: "/assets/nos-references/couleur/hyundai.webp" },
     { name: "Université Mohammed VI", logo: "/assets/nos-references/couleur/um6ss.webp" },
-    { name: "Dreamin", logo: "/assets/nos-references/couleur/dreamin.webp" },
-    { name: "GITEX AFRICA", logo: "/assets/nos-references/couleur/gitex-africa.webp" },
+    { name: "Dreamin", logo: "/assets/nos-references/couleur/dreamin-transparent.webp" },
+    { name: "GITEX AFRICA", logo: "/assets/nos-references/couleur/gitex-africa-transparent.webp" },
     { name: "DISAGRI", logo: "/assets/nos-references/couleur/disagri.webp" },
     { name: "GARDENIA", logo: "/assets/nos-references/couleur/gardenia.webp" },
     { name: "AFRICAMED", logo: "/assets/nos-references/couleur/africamed-noir.webp" },

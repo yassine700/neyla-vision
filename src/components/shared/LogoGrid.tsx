@@ -12,7 +12,7 @@ export function LogoGrid() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-40px" }}
           transition={{ duration: 0.45, delay: Math.min(i, 8) * 0.04 }}
-          className={`group flex h-36 items-center justify-center border-b border-r border-border p-6 md:h-44 md:p-10 ${ref.onDark ? "bg-background" : "bg-white"}`}
+          className={`group flex h-36 items-center justify-center border-b border-r border-border p-6 md:h-44 md:p-10 ${ref.onDark ? "bg-background" : "bg-logo-tile"}`}
         >
           <div className="flex h-20 w-36 items-center justify-center md:h-24 md:w-44">
             <img

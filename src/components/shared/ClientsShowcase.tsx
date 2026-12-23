@@ -46,7 +46,7 @@ export function ClientsShowcase({ max = 9 }: { max?: number }) {
         {shown.map((logo) => (
           <div
             key={logo.name}
-            className={`group grid min-h-28 place-items-center border-r border-b border-border p-6 ${logo.onDark ? "bg-background" : "bg-white"}`}
+            className={`group grid min-h-28 place-items-center border-r border-b border-border p-6 ${logo.onDark ? "bg-background" : "bg-logo-tile"}`}
           >
             <img
               src={logo.logo}
