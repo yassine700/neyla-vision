@@ -20,7 +20,7 @@ export function ClientsMarquee() {
         {logos.map((logo, i) => (
           <div
             key={`${logo.name}-${i}`}
-            className={`flex h-20 w-44 shrink-0 items-center justify-center rounded-md px-4 ${logo.onDark ? "border border-border bg-background" : "bg-white"}`}
+            className={`flex h-20 w-44 shrink-0 items-center justify-center rounded-md px-4 ${logo.onDark ? "border border-border bg-background" : "bg-logo-tile"}`}
           >
             <img
               src={logo.logo}
