@@ -12,7 +12,7 @@ export function LogoGrid() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-40px" }}
           transition={{ duration: 0.45, delay: Math.min(i, 8) * 0.04 }}
-          className="group flex h-36 items-center justify-center border-b border-r border-border bg-background p-6 md:h-44 md:p-10"
+          className={`group flex h-36 items-center justify-center border-b border-r border-border p-6 md:h-44 md:p-10 ${ref.onDark ? "bg-background" : "bg-white"}`}
         >
           <div className="flex h-20 w-36 items-center justify-center md:h-24 md:w-44">
             <img
@@ -20,7 +20,7 @@ export function LogoGrid() {
               alt={ref.name}
               loading="lazy"
               decoding="async"
-              className="max-h-full max-w-full object-contain opacity-70 grayscale transition duration-300 group-hover:scale-105 group-hover:opacity-100 group-hover:grayscale-0"
+              className="max-h-full max-w-full object-contain transition-transform duration-300 group-hover:scale-105"
             />
           </div>
         </motion.div>

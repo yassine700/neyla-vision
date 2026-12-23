@@ -7,6 +7,8 @@ export interface TeamMember {
 export interface ClientReference {
   name: string;
   logo: string;
+  /** Logo aux lettres blanches : à poser sur une vignette sombre au lieu de la vignette blanche. */
+  onDark?: boolean;
 }
 
 export interface VideoRealisation {
@@ -57,23 +59,27 @@ export const siteData: SiteData = {
     vimeoId: "1221114282",
   },
   references: [
-    { name: "Hyper U", logo: "/assets/nos-references/hyper-u.webp" },
-    { name: "Richbond", logo: "/assets/nos-references/richbond.webp" },
-    { name: "Simmons", logo: "/assets/nos-references/simmons.webp" },
-    { name: "Lafarge", logo: "/assets/nos-references/lafarge.webp" },
-    { name: "Expert du Sommeil", logo: "/assets/nos-references/expert-du-sommeil.webp" },
-    { name: "Real Madrid", logo: "/assets/nos-references/real-madrid.webp" },
-    { name: "FRMK Karaté", logo: "/assets/nos-references/FRMK.webp" },
-    { name: "Hundai", logo: "/assets/nos-references/hundai.webp" },
-    { name: "Université Mohammed VI", logo: "/assets/nos-references/UMP6.webp" },
-    { name: "Dreamin", logo: "/assets/nos-references/Dreamin.webp" },
-    { name: "GITEX AFRICA", logo: "/assets/nos-references/GITEX AFRICA.webp" },
-    { name: "DISAGRI", logo: "/assets/nos-references/DISAGRI.webp" },
-    { name: "GARDENIA", logo: "/assets/nos-references/GARDENIA.webp" },
-    { name: "AFRICAMED", logo: "/assets/nos-references/AFRICAMED.webp" },
-    { name: "Clinique Zarhoun", logo: "/assets/nos-references/Clinique Zarhoun.webp" },
-    { name: "MOROCCO FOUNDATION", logo: "/assets/nos-references/MOROCCO FOUNDATION.webp" },
-    { name: "HTGC", logo: "/assets/nos-references/HTGC.webp" },
+    { name: "Hyper U", logo: "/assets/nos-references/couleur/hyper-u.webp" },
+    { name: "Richbond", logo: "/assets/nos-references/couleur/richbond.webp" },
+    { name: "Simmons", logo: "/assets/nos-references/couleur/simmons.webp" },
+    { name: "Lafarge", logo: "/assets/nos-references/couleur/lafarge.webp" },
+    { name: "Expert du Sommeil", logo: "/assets/nos-references/couleur/expert-du-sommeil.webp" },
+    { name: "Real Madrid", logo: "/assets/nos-references/couleur/real-madrid.webp" },
+    { name: "FRMK Karaté", logo: "/assets/nos-references/couleur/frmk.webp" },
+    { name: "Hundai", logo: "/assets/nos-references/couleur/hyundai.webp" },
+    { name: "Université Mohammed VI", logo: "/assets/nos-references/UMP6.webp", onDark: true },
+    { name: "Dreamin", logo: "/assets/nos-references/couleur/dreamin.webp" },
+    { name: "GITEX AFRICA", logo: "/assets/nos-references/GITEX AFRICA.webp", onDark: true },
+    { name: "DISAGRI", logo: "/assets/nos-references/couleur/disagri.webp" },
+    { name: "GARDENIA", logo: "/assets/nos-references/couleur/gardenia.webp" },
+    { name: "AFRICAMED", logo: "/assets/nos-references/couleur/africamed.webp", onDark: true },
+    {
+      name: "Clinique Zarhoun",
+      logo: "/assets/nos-references/Clinique Zarhoun.webp",
+      onDark: true,
+    },
+    { name: "MOROCCO FOUNDATION", logo: "/assets/nos-references/couleur/morocco-foundation.webp" },
+    { name: "HTGC", logo: "/assets/nos-references/couleur/htgc.webp" },
   ],
   team: [
     {
