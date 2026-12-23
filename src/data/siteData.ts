@@ -73,6 +73,7 @@ export const siteData: SiteData = {
     { name: "Clinique Zarhoun", logo: "/assets/nos-references/Clinique Zarhoun.webp" },
     { name: "MOROCCO FOUNDATION", logo: "/assets/nos-references/MOROCCO FOUNDATION.webp" },
     { name: "HTGC", logo: "/assets/nos-references/HTGC.webp" },
+    { name: "Hyper U", logo: "/assets/nos-references/hyper-u.webp" },
   ],
   team: [
     {
