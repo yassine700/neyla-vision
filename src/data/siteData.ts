@@ -57,6 +57,7 @@ export const siteData: SiteData = {
     vimeoId: "1221114282",
   },
   references: [
+    { name: "Hyper U", logo: "/assets/nos-references/hyper-u.webp" },
     { name: "Richbond", logo: "/assets/nos-references/richbond.webp" },
     { name: "Simmons", logo: "/assets/nos-references/simmons.webp" },
     { name: "Lafarge", logo: "/assets/nos-references/lafarge.webp" },
@@ -73,7 +74,6 @@ export const siteData: SiteData = {
     { name: "Clinique Zarhoun", logo: "/assets/nos-references/Clinique Zarhoun.webp" },
     { name: "MOROCCO FOUNDATION", logo: "/assets/nos-references/MOROCCO FOUNDATION.webp" },
     { name: "HTGC", logo: "/assets/nos-references/HTGC.webp" },
-    { name: "Hyper U", logo: "/assets/nos-references/hyper-u.webp" },
   ],
   team: [
     {
