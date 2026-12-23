@@ -95,7 +95,7 @@
   --destructive-foreground: oklch(1 0 0);
   --border: oklch(0.284 0.016 264.3);
   /* Fond des vignettes de logos clients */
-  --logo-tile: #383c40;
+  --logo-tile: #162125;
   --input: oklch(1 0 0 / 16%);
   --ring: oklch(0.555 0.216 23.1);
   --chart-1: oklch(0.567 0.238 27.5);
