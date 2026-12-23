@@ -73,7 +73,6 @@ export const siteData: SiteData = {
     { name: "DISAGRI", logo: "/assets/nos-references/couleur/disagri.webp" },
     { name: "GARDENIA", logo: "/assets/nos-references/couleur/gardenia.webp" },
     { name: "AFRICAMED", logo: "/assets/nos-references/couleur/africamed-noir.webp" },
-    { name: "Clinique Zarhoun", logo: "/assets/nos-references/couleur/clinique-zarhoun.webp" },
     { name: "MOROCCO FOUNDATION", logo: "/assets/nos-references/couleur/morocco-foundation.webp" },
     { name: "HTGC", logo: "/assets/nos-references/couleur/htgc.webp" },
   ],
