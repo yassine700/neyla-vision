@@ -75,8 +75,8 @@ export const siteData: SiteData = {
     { name: "AFRICAMED", logo: "/assets/nos-references/couleur/africamed-noir-anthracite.webp" },
     { name: "MOROCCO FOUNDATION", logo: "/assets/nos-references/couleur/morocco-foundation.webp" },
     { name: "HTGC", logo: "/assets/nos-references/couleur/htgc-anthracite.webp" },
-    { name: "UGEP", logo: "/assets/nos-references/couleur/ugep-anthracite.webp" },
-    { name: "Fédération nationale", logo: "/assets/nos-references/couleur/federation-nationale-anthracite.webp" },
+    { name: "UGEP", logo: "/assets/nos-references/couleur/ugep-contour.webp" },
+    { name: "Fédération nationale", logo: "/assets/nos-references/couleur/federation-nationale-contour.webp" },
   ],
   team: [
     {
