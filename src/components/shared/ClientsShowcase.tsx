@@ -42,18 +42,18 @@ export function ClientsShowcase({ max = 9 }: { max?: number }) {
         </div>
       </Reveal>
 
-      <div className="grid grid-cols-2 border-t border-l border-border sm:grid-cols-3">
+      <div className="grid grid-cols-3 border-t border-l border-border">
         {shown.map((logo) => (
           <div
             key={logo.name}
-            className={`group grid min-h-28 place-items-center border-r border-b border-border p-6 ${logo.onDark ? "bg-background" : "bg-logo-tile"}`}
+            className={`group grid min-h-20 place-items-center border-r border-b border-border p-3 sm:min-h-28 sm:p-6 ${logo.onDark ? "bg-background" : "bg-logo-tile"}`}
           >
             <img
               src={logo.logo}
               alt={logo.name}
               loading="lazy"
               decoding="async"
-              className="h-14 w-auto max-w-[150px] object-contain transition-transform duration-300 group-hover:scale-105"
+              className="h-9 w-auto max-w-full sm:h-14 sm:max-w-[150px] object-contain transition-transform duration-300 group-hover:scale-105"
             />
           </div>
         ))}

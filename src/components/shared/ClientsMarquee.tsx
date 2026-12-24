@@ -15,19 +15,19 @@ export function ClientsMarquee() {
   const logos = [...refs, ...refs];
 
   return (
-    <div className="relative overflow-hidden border-y border-border py-10">
-      <div className="flex w-max animate-marquee items-center gap-6">
+    <div className="relative overflow-hidden border-y border-border py-6 sm:py-10">
+      <div className="flex w-max animate-marquee items-center gap-4 sm:gap-6">
         {logos.map((logo, i) => (
           <div
             key={`${logo.name}-${i}`}
-            className={`flex h-20 w-44 shrink-0 items-center justify-center rounded-md px-4 ${logo.onDark ? "border border-border bg-background" : "bg-logo-tile"}`}
+            className={`flex h-14 w-28 shrink-0 items-center justify-center rounded-md px-2 sm:h-20 sm:w-44 sm:px-4 ${logo.onDark ? "border border-border bg-background" : "bg-logo-tile"}`}
           >
             <img
               src={logo.logo}
               alt={logo.name}
               loading="lazy"
               decoding="async"
-              className="h-14 w-auto max-w-full object-contain"
+              className="h-9 w-auto max-w-full sm:h-14 object-contain"
             />
           </div>
         ))}
