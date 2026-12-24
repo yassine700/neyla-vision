@@ -100,6 +100,7 @@ export const siteData: SiteData = {
   ],
 
   realisations: [
+    { title: "UGEP", url: "https://youtu.be/_Oeo3kE7QF0", youtubeId: "_Oeo3kE7QF0" },
     { title: "HTGC", url: "https://youtu.be/gOTkur-rR_w", youtubeId: "gOTkur-rR_w" },
     { title: "DREAMIN AFRICA 2026", url: "https://youtu.be/fyRIb0gvMcE", youtubeId: "fyRIb0gvMcE" },
     { title: "DREAMIN AFRICA 2026", url: "https://youtu.be/r_QRniO6vIM", youtubeId: "r_QRniO6vIM" },
